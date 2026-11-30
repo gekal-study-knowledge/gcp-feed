@@ -1,0 +1,10 @@
+"date": "2026-11-30"
+"generated_at": "2026-11-30 22:01:14 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 1
+"sources":
+  - "google_cloud_japan_blog"
+"overview": |
+  この日は Google Cloud Japan ブログの導入事例 1 本のみでした。2023 年 7 月 28 日に検知された BlackCat (ALPHV) によるランサムウェア攻撃で被害を受けたセイコーグループが、侵入を防ぐ対策から早期検知と被害最小化を重視するゼロトラスト型の戦略へ転換し、その中核に Mandiant Threat Defense と Google Security Operations (Google SecOps) を採用した経緯を紹介しています。当時 EDR を展開できていたのは全体の 20% 程度で、間に合わなかったサーバーは暗号化されたこと、リモートアクセス用 VPN の広範な利用や多要素認証の未対応が要因だったこと、その後 SASE の導入、個人情報管理の見直し、認証基盤の強化を進めていることが語られています。
+"topics":
+  - "導入事例: セイコーグループがランサムウェア被害 (2023 年 7 月、BlackCat/ALPHV) を機に Mandiant Threat Defense と Google SecOps でゼロトラスト型の検知・対応体制へ移行"
