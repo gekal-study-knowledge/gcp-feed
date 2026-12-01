@@ -1,14 +1,20 @@
 "date": "2026-12-01"
-"generated_at": "2026-12-01 22:02:00 JST"
+"generated_at": "2026-12-02 06:01:08 JST"
 "generated_by": "AI (Claude Opus 5)"
-"article_count": 6
+"article_count": 11
 "sources":
   - "google_cloud_ai_ml_blog"
   - "google_cloud_blog"
+  - "google_cloud_japan_blog"
 "overview": |
-  この日は 2 ソースから 6 本で、AI ブログと Google Cloud ブログに同じ記事が 2 本重複しているため実質 4 本でした。11 月の AI インフラとオーケストレーションのまとめでは、第 8 世代 TPU に TPU 8t と 5th Gen AMD EPYC ホスト CPU・Boardfly ネットワークを組み合わせてハードウェアレベルの機密推論とファインチューニングを可能にする TPU 8tx と、TPU 8i のダイを 2 つ載せて演算・オンチップ SRAM・HBM 帯域 (384 GB HBM、17.2 TB/s) を倍増した TPU 8i Max が加わり、Cloud TPU クラスター全体で KV キャッシュの階層化と転送を高速化するオープンソースの C++ ライブラリ TPU Sync も紹介されました。GKE 上のエージェントに Gemini platform のエージェントガバナンスが使えるようになり、Cloud Run やクロスクラウドと同じ ID・レジストリ・ポリシーでクライアントからのアクセスとエージェントの外向き通信を統制できます。ADK で NL2SQL データエージェントを評価する記事は、組み込みの tool_trajectory_avg_score や response_match_score が正しい SQL の言い換えを減点してしまう問題を挙げ、SQL の意味を踏まえたカスタム評価指標の作り方を解説しています。Cloud CISO Perspectives では、Google Threat Intelligence の Sandra Joyce 氏が Security Summit 2026 をもとに、エージェントと LLM がもたらす脅威の変化に対するマシンの速度での防御について CISO 向けの指針をまとめています。
+  この日は 3 ソースから 11 本で、AI ブログと Google Cloud ブログに同じ記事が 2 本重複しているため実質 9 本でした。11 月の AI インフラとオーケストレーションのまとめでは、第 8 世代 TPU に TPU 8t と 5th Gen AMD EPYC ホスト CPU・Boardfly ネットワークを組み合わせてハードウェアレベルの機密推論とファインチューニングを可能にする TPU 8tx と、TPU 8i のダイを 2 つ載せて演算・オンチップ SRAM・HBM 帯域 (384 GB HBM、17.2 TB/s) を倍増した TPU 8i Max が加わり、Cloud TPU クラスター全体で KV キャッシュの階層化と転送を高速化するオープンソースの C++ ライブラリ TPU Sync も紹介されました。GKE 上のエージェントに Gemini platform のエージェントガバナンスが使えるようになり、Cloud Run やクロスクラウドと同じ ID・レジストリ・ポリシーでクライアントからのアクセスとエージェントの外向き通信を統制できます。ADK で NL2SQL データエージェントを評価する記事は、組み込みの tool_trajectory_avg_score や response_match_score が正しい SQL の言い換えを減点してしまう問題を挙げ、SQL の意味を踏まえたカスタム評価指標の作り方を解説しています。Cloud CISO Perspectives では、Google Threat Intelligence の Sandra Joyce 氏が Security Summit 2026 をもとに、エージェントと LLM がもたらす脅威の変化に対するマシンの速度での防御について CISO 向けの指針をまとめています。後から取り込まれた日本語ブログ 5 本は 11 月 14〜25 日の米国記事の抄訳で、サイドカーレスのサービスメッシュを実現する GKE のアンビエント ネットワーキングの一般提供 (Traffic Director と Certificate Authority Service によるマネージド コントロール プレーン、ノードごとの L4 Envoy プロキシ)、Cloud SQL for PostgreSQL 向けデータベース センターの評価機能 (プレビュー、クローンしたインスタンスで合成ベンチマークを自動実行して推奨事項の効果を検証するエージェント ワークフロー)、Workspace MCP サーバーと Workspace CLI の一般提供と Google Cloud Agent Gateway を組み合わせた AI エージェントの統制、2026 年 Gartner Magic Quadrant の SIEM 部門で Google がリーダーに選出され 15 社中「ビジョンの完全性」で最高評価を得たこと、Chrome Enterprise の IGEL OS 対応 (近日 IGEL Marketplace で提供) を含む医療向け保護機能の拡充を取り上げています。
 "topics":
   - "AI インフラ 11 月まとめ: TPU 8tx (機密推論・ファインチューニング) と TPU 8i Max (384 GB HBM・17.2 TB/s)、オープンソースの TPU Sync"
   - "GKE: Gemini platform のエージェントガバナンスが GKE 上のエージェントに対応 (Cloud Run・クロスクラウドと共通の ID・レジストリ・ポリシー)"
   - "ADK: NL2SQL データエージェント向けに SQL の意味を踏まえたカスタム評価指標を設計"
   - "セキュリティ: Cloud CISO Perspectives で Security Summit 2026 を踏まえたマシンの速度での防御の指針"
+  - "GKE (日本語抄訳): アンビエント ネットワーキングが一般提供、サイドカーレスのサービスメッシュ"
+  - "データベース センター (日本語抄訳): Cloud SQL for PostgreSQL 向け評価機能がプレビュー、クローン上で推奨変更をベンチマーク"
+  - "Workspace (日本語抄訳): Workspace MCP サーバーと Workspace CLI が一般提供、Cloud Agent Gateway と統合した AI エージェントの統制"
+  - "Google SecOps (日本語抄訳): 2026 年 Gartner Magic Quadrant SIEM 部門でリーダー、ビジョンの完全性で 15 社中最高評価"
+  - "Chrome Enterprise (日本語抄訳): 医療向け保護機能を拡充、IGEL OS に対応"

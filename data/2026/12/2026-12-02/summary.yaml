@@ -1,0 +1,14 @@
+"date": "2026-12-02"
+"generated_at": "2026-12-02 06:01:08 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 5
+"sources":
+  - "google_cloud_blog"
+"overview": |
+  この日は Google Cloud ブログの 1 ソースから 5 本でした。Google Cloud Next '26 で発表された Network Services Monitoring がプレビューになり、GKE アンビエント ネットワーキング向けにデータプレーンから得た L4 テレメトリ (スループット、レイテンシ、接続数、エラー率) を OpenTelemetry のセマンティック規約に沿って App Hub のアプリケーション コンテキスト付きで可視化し、エージェントやコード変更なしで 1 ホップのサービス依存関係の把握や推奨アラートの設定ができます。BigQuery では、レイアウトを考慮した PDF の解析とチャンク分割、自律型エンベディング テーブルでのベクトルのバックグラウンド保守、自然言語での検索を組み合わせ、Cloud Storage 上の文書から標準 SQL だけで RAG と文書分析のパイプラインを組む方法が紹介されました。また BigQuery の AI.AGG() 関数が一般提供となり、プレビュー時の段落要約に加えてカスタムの構造化出力に対応し、新しいトークンベースのコスト管理と組み合わせて本番向けのセマンティック集計パイプラインを SQL で作れるようになっています。クロスクラウドのエージェント向けコンテキスト エンジニアリングの記事は、Snowflake のセマンティック ビューと Databricks のメトリック ビューを Knowledge Catalog に取り込み、Lakehouse のテーブルとの関係を示すコンテキスト セットを加えることで、Gemini Enterprise のエージェント (Knowledge Catalog 連携はプレビュー) が部門ごとの指標定義どおりに回答できることを示しています。セキュリティでは、IDC の調査で Gemini in Google Security Operations の 3 年間の ROI が 319% と算出され、重大インシデントへの対応時間が半減したこと、Omdia が 3 つの Security Operations エージェントを技術的に評価したことが報告されました。
+"topics":
+  - "Network Services Monitoring: プレビュー、GKE アンビエント ネットワーキング向けに App Hub コンテキスト付きの L4 テレメトリを可視化"
+  - "BigQuery: PDF のレイアウト考慮パースと自律型エンベディング テーブルで SQL だけの RAG・文書分析パイプライン"
+  - "BigQuery: AI.AGG() が一般提供、カスタム構造化出力とトークンベースのコスト管理に対応"
+  - "Knowledge Catalog / Gemini Enterprise: Snowflake・Databricks のセマンティック モデルを取り込みクロスクラウドのエージェントに業務コンテキストを提供"
+  - "Google SecOps: IDC 調査で Gemini in Security Operations の 3 年 ROI 319%、重大インシデント対応時間が半減"
