@@ -1,0 +1,14 @@
+"date": "2026-12-01"
+"generated_at": "2026-12-01 22:02:00 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 6
+"sources":
+  - "google_cloud_ai_ml_blog"
+  - "google_cloud_blog"
+"overview": |
+  この日は 2 ソースから 6 本で、AI ブログと Google Cloud ブログに同じ記事が 2 本重複しているため実質 4 本でした。11 月の AI インフラとオーケストレーションのまとめでは、第 8 世代 TPU に TPU 8t と 5th Gen AMD EPYC ホスト CPU・Boardfly ネットワークを組み合わせてハードウェアレベルの機密推論とファインチューニングを可能にする TPU 8tx と、TPU 8i のダイを 2 つ載せて演算・オンチップ SRAM・HBM 帯域 (384 GB HBM、17.2 TB/s) を倍増した TPU 8i Max が加わり、Cloud TPU クラスター全体で KV キャッシュの階層化と転送を高速化するオープンソースの C++ ライブラリ TPU Sync も紹介されました。GKE 上のエージェントに Gemini platform のエージェントガバナンスが使えるようになり、Cloud Run やクロスクラウドと同じ ID・レジストリ・ポリシーでクライアントからのアクセスとエージェントの外向き通信を統制できます。ADK で NL2SQL データエージェントを評価する記事は、組み込みの tool_trajectory_avg_score や response_match_score が正しい SQL の言い換えを減点してしまう問題を挙げ、SQL の意味を踏まえたカスタム評価指標の作り方を解説しています。Cloud CISO Perspectives では、Google Threat Intelligence の Sandra Joyce 氏が Security Summit 2026 をもとに、エージェントと LLM がもたらす脅威の変化に対するマシンの速度での防御について CISO 向けの指針をまとめています。
+"topics":
+  - "AI インフラ 11 月まとめ: TPU 8tx (機密推論・ファインチューニング) と TPU 8i Max (384 GB HBM・17.2 TB/s)、オープンソースの TPU Sync"
+  - "GKE: Gemini platform のエージェントガバナンスが GKE 上のエージェントに対応 (Cloud Run・クロスクラウドと共通の ID・レジストリ・ポリシー)"
+  - "ADK: NL2SQL データエージェント向けに SQL の意味を踏まえたカスタム評価指標を設計"
+  - "セキュリティ: Cloud CISO Perspectives で Security Summit 2026 を踏まえたマシンの速度での防御の指針"

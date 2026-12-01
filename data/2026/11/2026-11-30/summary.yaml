@@ -1,10 +1,17 @@
 "date": "2026-11-30"
-"generated_at": "2026-11-30 22:01:14 JST"
+"generated_at": "2026-12-01 22:02:00 JST"
 "generated_by": "AI (Claude Opus 5)"
-"article_count": 1
+"article_count": 3
 "sources":
+  - "gcp_release_notes"
+  - "google_cloud_blog"
   - "google_cloud_japan_blog"
 "overview": |
-  この日は Google Cloud Japan ブログの導入事例 1 本のみでした。2023 年 7 月 28 日に検知された BlackCat (ALPHV) によるランサムウェア攻撃で被害を受けたセイコーグループが、侵入を防ぐ対策から早期検知と被害最小化を重視するゼロトラスト型の戦略へ転換し、その中核に Mandiant Threat Defense と Google Security Operations (Google SecOps) を採用した経緯を紹介しています。当時 EDR を展開できていたのは全体の 20% 程度で、間に合わなかったサーバーは暗号化されたこと、リモートアクセス用 VPN の広範な利用や多要素認証の未対応が要因だったこと、その後 SASE の導入、個人情報管理の見直し、認証基盤の強化を進めていることが語られています。
+  この日は 3 ソースから 3 本で、リリースノート、Google Cloud ブログ、Google Cloud Japan ブログが 1 本ずつでした。リリースノートでは、Agent Platform Workbench の Debian 12 (workbench-instances-2603) 以降のインスタンスで Antigravity CLI が一般提供となり、新規インスタンスでは既定で有効、enable-antigravity メタデータを false にすると無効化できます。AlloyDB for PostgreSQL のパラメーター化されたセキュアビューが一般提供となり、Apigee hybrid v1.14.11 がセキュリティ修正を含むパッチとしてリリースされました。Cortex Framework 7.1.0 は、自然言語でデータプロダクトを構築するエージェントスキル、財務分析などのテンプレートを持つ BigQuery 会話型データエージェントと Gemini への自動公開、Salesforce Sales / Service Cloud 連携、SAP Business Data Cloud 連携の強化、宣言的な行・列レベルセキュリティとデータ品質アサーション、Git へのデプロイなどを追加しました。JPY や KRW など小数 2 桁でない通貨の金額スケーリングの修正を含み、7.0 からの更新では一部テーブルの一度きりのフルリフレッシュが必要です。Document AI のカスタム抽出プロセッサーではグラウンディングの厳密さを切り替えられる設定がプレビューになり、GKE では C4N シリーズの Local SSD 付きマシンタイプ (c4n-standard-*-lssd、c4n-highmem-*-lssd) が一般提供になりました。セキュリティ面では、Agent Studio の App Builder で 2026 年 9 月 2 日より前に作成したウェブアプリの自動生成 /api-proxy エンドポイントにあった SSRF と confused deputy の脆弱性に対処しており、該当アプリは Agent Studio で再生成・再デプロイが必要です。Google Cloud ブログは、Anyscale やオープンソースコミュニティと進めてきた Ray on GKE の可観測性強化として、Ray Dashboard での Kubernetes イベント表示、ノードと GPU の障害転送、Cloud TPU 上の JAX のオンデマンドプロファイリング、Cloud Logging での構造化 Ray ログの 4 つを紹介しました。Google Cloud Japan ブログの導入事例では、2023 年 7 月 28 日に検知された BlackCat (ALPHV) によるランサムウェア攻撃で被害を受けたセイコーグループが、侵入を防ぐ対策から早期検知と被害最小化を重視するゼロトラスト型の戦略へ転換し、その中核に Mandiant Threat Defense と Google Security Operations (Google SecOps) を採用した経緯を紹介しています。当時 EDR を展開できていたのは全体の 20% 程度で、間に合わなかったサーバーは暗号化されたこと、リモートアクセス用 VPN の広範な利用や多要素認証の未対応が要因だったこと、その後 SASE の導入、個人情報管理の見直し、認証基盤の強化を進めていることが語られています。
 "topics":
+  - "セキュリティ更新: Agent Studio の App Builder で 2026 年 9 月 2 日より前に作成したウェブアプリの /api-proxy に SSRF・confused deputy の脆弱性、再生成と再デプロイが必要"
+  - "GA: Agent Platform Workbench の Antigravity CLI、AlloyDB のパラメーター化セキュアビュー、GKE の C4N Local SSD マシンタイプ"
+  - "Cortex Framework 7.1.0: データプロダクト構築エージェントスキル、BigQuery 会話型データエージェントと Gemini への公開、Salesforce・SAP BDC 連携、宣言的セキュリティ・品質アサーション (7.0 からは一部フルリフレッシュが必要)"
+  - "その他リリース: Apigee hybrid v1.14.11 (セキュリティ修正)、Document AI カスタム抽出のグラウンディング設定 (プレビュー)"
+  - "Ray on GKE の可観測性: Kubernetes イベント表示、ノード・GPU 障害転送、TPU 上の JAX プロファイリング、構造化ログ"
   - "導入事例: セイコーグループがランサムウェア被害 (2023 年 7 月、BlackCat/ALPHV) を機に Mandiant Threat Defense と Google SecOps でゼロトラスト型の検知・対応体制へ移行"

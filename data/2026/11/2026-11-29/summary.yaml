@@ -1,0 +1,10 @@
+"date": "2026-11-29"
+"generated_at": "2026-12-01 22:02:00 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 1
+"sources":
+  - "gcp_release_notes"
+"overview": |
+  この日はリリースノート 1 本のみで、Cortex Framework バージョン 7.1 での非推奨化の告知でした。Knowledge Catalog 同期用の uv run cortex-kc-sync コマンドが非推奨となり、デプロイスクリプトや自動化パイプラインは uv run cortex-create-kc-data-products コマンドへの移行が求められます。あわせて、従来の構成フィールド、コマンドラインフラグ、ビルダーエイリアス、パーティション指定値も、標準化されたデプロイ構成と拡張パターンに置き換える形で非推奨になりました。
+"topics":
+  - "Cortex Framework 7.1 の非推奨: cortex-kc-sync コマンド (cortex-create-kc-data-products へ移行)、従来の構成フィールド・フラグ・ビルダーエイリアス・パーティション値"
