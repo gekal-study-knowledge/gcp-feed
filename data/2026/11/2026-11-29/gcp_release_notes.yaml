@@ -1,0 +1,9 @@
+"entries":
+  "752604657d6ec1187c1f9d2844ee9bef":
+    "id": "752604657d6ec1187c1f9d2844ee9bef"
+    "title": "November 29, 2026"
+    "link": "https://docs.cloud.google.com/release-notes#November_29_2026"
+    "published": "2026-11-29 17:00:00"
+    "fetched": "2026-12-01 10:07:13"
+    "summary": "<h2 class=\"release-note-product-title\">Cortex Framework</h2>\n<h3>Deprecated</h3>\n<p>Version 7.1 deprecates the following command and legacy configuration options:</p>\n<ul>\n<li><strong><a href=\"https://docs.cloud.google.com/cortex/docs/uv-run-cortex-create-kc-data-products\">Renamed Knowledge Catalog synchronization command</a></strong>:\nThe <code>uv run cortex-kc-sync</code> command is deprecated. Update deployment scripts\nand automation pipelines to use the\n<a href=\"https://docs.cloud.google.com/cortex/docs/uv-run-cortex-create-kc-data-products\"><code>uv run cortex-create-kc-data-products</code> command</a>.</li>\n<li><strong><a href=\"https://docs.cloud.google.com/cortex/docs/deprecations#v7-1-deprecations\">Legacy configuration fields, flags, and builder aliases</a></strong>:\nLegacy configuration fields, command-line flags, builder aliases, and\npartitioning values are deprecated in favor of standardized\n<a href=\"https://docs.cloud.google.com/cortex/docs/deployment-configuration#partitioning-details\">deployment configuration</a>\nand <a href=\"https://docs.cloud.google.com/cortex/docs/extensibility-guide\">extensibility</a> patterns. For the\ncomplete list of replacements and migration guidance, see\n<a href=\"https://docs.cloud.google.com/cortex/docs/deprecations#v7-1-deprecations\">Cortex Framework deprecations</a>.</li>\n</ul>"
+"last_updated": "2026-12-01 10:07:13 JST"
