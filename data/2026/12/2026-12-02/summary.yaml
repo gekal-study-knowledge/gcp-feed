@@ -1,14 +1,26 @@
 "date": "2026-12-02"
-"generated_at": "2026-12-02 06:01:08 JST"
+"generated_at": "2026-12-03 06:01:23 JST"
 "generated_by": "AI (Claude Opus 5)"
-"article_count": 5
+"article_count": 12
 "sources":
+  - "gcp_release_notes"
+  - "google_cloud_ai_ml_blog"
   - "google_cloud_blog"
+  - "google_cloud_japan_blog"
 "overview": |
-  この日は Google Cloud ブログの 1 ソースから 5 本でした。Google Cloud Next '26 で発表された Network Services Monitoring がプレビューになり、GKE アンビエント ネットワーキング向けにデータプレーンから得た L4 テレメトリ (スループット、レイテンシ、接続数、エラー率) を OpenTelemetry のセマンティック規約に沿って App Hub のアプリケーション コンテキスト付きで可視化し、エージェントやコード変更なしで 1 ホップのサービス依存関係の把握や推奨アラートの設定ができます。BigQuery では、レイアウトを考慮した PDF の解析とチャンク分割、自律型エンベディング テーブルでのベクトルのバックグラウンド保守、自然言語での検索を組み合わせ、Cloud Storage 上の文書から標準 SQL だけで RAG と文書分析のパイプラインを組む方法が紹介されました。また BigQuery の AI.AGG() 関数が一般提供となり、プレビュー時の段落要約に加えてカスタムの構造化出力に対応し、新しいトークンベースのコスト管理と組み合わせて本番向けのセマンティック集計パイプラインを SQL で作れるようになっています。クロスクラウドのエージェント向けコンテキスト エンジニアリングの記事は、Snowflake のセマンティック ビューと Databricks のメトリック ビューを Knowledge Catalog に取り込み、Lakehouse のテーブルとの関係を示すコンテキスト セットを加えることで、Gemini Enterprise のエージェント (Knowledge Catalog 連携はプレビュー) が部門ごとの指標定義どおりに回答できることを示しています。セキュリティでは、IDC の調査で Gemini in Google Security Operations の 3 年間の ROI が 319% と算出され、重大インシデントへの対応時間が半減したこと、Omdia が 3 つの Security Operations エージェントを技術的に評価したことが報告されました。
+  この日は 4 ソースから 12 本で、NATO 関連の記事が AI ブログと Google Cloud ブログに重複しているため実質 11 本でした。リリースノートでは、API Gateway 向けのエージェント スキル 4 種 (OpenAPI 仕様の作成、バックエンドのセキュリティとレート制限、MCP サーバー化、トラブルシューティング) が公開リポジトリ google/skills で提供され、REST API を MCP ツールとして公開する機能はプレビューです。Cloud CDN の画像最適化が C2PA のコンテンツ認証情報に対応し (一般提供)、Compute Engine では単一 VM のステートフル ワークロードをゾーン障害から守る高可用性コントローラがプレビューとなり、障害時や手動フェイルオーバー時にリージョン ディスクを強制アタッチしてセカンダリ ゾーンで同じ構成の VM を起動しトラフィックを切り替えます。Dialogflow CX では破壊的変更が多く、$sys.func.SPLIT と $sys.func.SUBSTITUTE が Java 正規表現から RE2 構文に変わり (先読み・後読み、後方参照、\Z は非対応で \z を使用、10,000 命令を超えるパターンはエラー)、Webhook・ツール・環境の更新時に保存済みの認証情報を再入力またはクリアする必要があり、インポートやリストアではサービス エージェントのアクセス トークン認証の新規設定が拒否されます。あわせて DeployFlow などが Webhook パスワードや OAuth クライアント シークレットを「REDACTED」で上書きしていた不具合が修正され (上書きされた設定は認証情報の再入力が必要)、Google Chat の HTTP Webhook でのベアラー トークン検証や Slack Webhook での 5 分を超えるタイムスタンプの拒否といったセキュリティ強化も入りました。ブログでは、Google Cloud がスペインの国家安全保障局 (ONS) と国立暗号センター (CCN) から NATO D32 フレームワークに基づく NATO Restricted ワークロードのセキュリティ承認を取得し、NATO Unclassified・NATO Restricted とスペインの Difusión Limitada の区分に対応したほか、Google Cloud Next 2027 の登録が始まり、2027 年 4 月 13〜15 日にラスベガスの Mandalay Bay で開催され、2027 年 1 月 28 日までの早期登録は 1,099 ドルです。Next '26 で発表された Network Services Monitoring がプレビューになり、GKE アンビエント ネットワーキング向けにデータプレーンから得た L4 テレメトリ (スループット、レイテンシ、接続数、エラー率) を OpenTelemetry のセマンティック規約に沿って App Hub のアプリケーション コンテキスト付きで可視化し、エージェントやコード変更なしで 1 ホップのサービス依存関係の把握や推奨アラートの設定ができます。BigQuery では、レイアウトを考慮した PDF の解析とチャンク分割、自律型エンベディング テーブルでのベクトルのバックグラウンド保守、自然言語での検索を組み合わせて標準 SQL だけで RAG と文書分析のパイプラインを組む方法が紹介され、AI.AGG() 関数が一般提供となってカスタムの構造化出力とトークンベースのコスト管理に対応しました。クロスクラウドのエージェント向けコンテキスト エンジニアリングの記事は、Snowflake のセマンティック ビューと Databricks のメトリック ビューを Knowledge Catalog に取り込み、Gemini Enterprise のエージェント (Knowledge Catalog 連携はプレビュー) が部門ごとの指標定義どおりに回答できることを示しています。セキュリティでは、IDC の調査で Gemini in Google Security Operations の 3 年間の ROI が 319% と算出され、重大インシデントへの対応時間が半減したこと、Omdia が 3 つの Security Operations エージェントを技術的に評価したことが報告されました。日本語ブログ 3 本は 11 月 21 日の米国記事の抄訳で、許可ルールと拒否ルールを 1 つのスキーマにまとめポリシーの定義と適用を分離する Cloud IAM の統合アクセス ポリシー (UAP) のプレビュー (追加料金なし)、AI Studio の未加工の API キーをアプリケーションのデフォルト認証情報や専用サービス アカウント、Secret Manager と利用額上限で置き換える手順のガイド、合成データ エステートでデータ エージェントを検証する社内データ シミュレータ (「風洞」) を取り上げています。
 "topics":
+  - "API Gateway: エージェント スキル 4 種を google/skills で公開、REST API の MCP ツール化はプレビュー"
+  - "Cloud CDN: 画像最適化が C2PA コンテンツ認証情報に対応 (一般提供)"
+  - "Compute Engine: 単一 VM をゾーン障害から守る高可用性コントローラがプレビュー、リージョン ディスクを強制アタッチしてセカンダリ ゾーンへ移動"
+  - "Dialogflow CX (破壊的変更): SPLIT・SUBSTITUTE が RE2 構文に、Webhook・ツール更新時は認証情報の再入力が必要、REDACTED 上書きの不具合を修正"
+  - "コンプライアンス: スペイン ONS・CCN から NATO D32 に基づく NATO Restricted ワークロードの承認を取得"
+  - "イベント: Google Cloud Next 2027 の登録開始、2027 年 4 月 13〜15 日 Mandalay Bay、1 月 28 日までの早期登録は 1,099 ドル"
   - "Network Services Monitoring: プレビュー、GKE アンビエント ネットワーキング向けに App Hub コンテキスト付きの L4 テレメトリを可視化"
   - "BigQuery: PDF のレイアウト考慮パースと自律型エンベディング テーブルで SQL だけの RAG・文書分析パイプライン"
   - "BigQuery: AI.AGG() が一般提供、カスタム構造化出力とトークンベースのコスト管理に対応"
   - "Knowledge Catalog / Gemini Enterprise: Snowflake・Databricks のセマンティック モデルを取り込みクロスクラウドのエージェントに業務コンテキストを提供"
   - "Google SecOps: IDC 調査で Gemini in Security Operations の 3 年 ROI 319%、重大インシデント対応時間が半減"
+  - "Cloud IAM (日本語抄訳): 統合アクセス ポリシー (UAP) がプレビュー、許可・拒否ルールを統合しポリシー定義と適用を分離"
+  - "セキュリティ (日本語抄訳): 未加工の API キーを ADC・サービス アカウント・Secret Manager で置き換えるガイド"
+  - "データ エージェント (日本語抄訳): 合成データ エステートでエージェントを検証する社内データ シミュレータ「風洞」"
