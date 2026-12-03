@@ -1,0 +1,21 @@
+"date": "2026-12-03"
+"generated_at": "2026-12-04 06:01:25 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 13
+"sources":
+  - "google_cloud_ai_ml_blog"
+  - "google_cloud_blog"
+  - "google_cloud_japan_blog"
+"overview": |
+  この日は 3 ソースから 13 本で、Bigtable と Firestore の会話型分析の記事が AI ブログと Google Cloud ブログに重複しているため実質 12 本でした。Conversational Analytics が Bigtable と Firestore にプレビューで拡大し、AlloyDB、BigQuery、Cloud SQL、Looker、Spanner に続いて非リレーショナル データベースでも自然言語でのデータ探索ができるようになり、開発者は Conversational Analytics API と MCP 連携で自律型データ エージェントをアプリに組み込めます。Google Cloud ブログでは、プロアクティブな容量計画、数秒以内に障害を検知して迂回する仕組み、コントロール プレーンとデータ プレーンの分離などで自己修復するグローバル ネットワークの仕組みを解説したほか、GNN と LLM を使ってマシン障害の部品を 95% 超の適合率・再現率で特定する HardwareDx を紹介し、ルールベースとの比較で QA の引き渡し時間を NVIDIA H100 GPU で 28.3%、Cloud TPU で 25.1%、稼働中の修理ダウンタイムを GPU で 18.3%、TPU で 16.1% 短縮したと報告しています。ハードウェアの TEE と検証可能な MCP アーキテクチャを組み合わせ、GDPR や EU AI Act のデータ ガバナンスに対応するコンプライアンス エージェントを隔離環境で動かすリファレンス実装「agentic compliance bridge」がオープンソースで公開され、パートナーが Gemini 向けのオープンソースのデモ ジェネレーターで顧客向けのデモを数分で構築している事例 (CDW、Devoteam、Tridorian、Netpremacy、Intuitive.AI) も紹介されました。日本語ブログ 7 本のうち 6 本は 11 月の米国記事の抄訳で、TPU クラスタ全体のモデル状態レイヤとして KV キャッシュと重み転送を高速化するオープンソースの C++ ライブラリ TPU Sync (2,350 億〜4,800 億パラメータの MoE モデルで KV 転送レイテンシを 90% 以上削減、TTFT を平均 90% 短縮)、AlloyDB AI の SQL 関数 ai.classify と ai.extract のプレビュー (PostgreSQL 18 上の google_ml_integration 1.6.1 以降)、Apache Spark 4.2・Java 25・Python 3.13・Apache Iceberg 1.12 を採用した Managed Service for Apache Spark 4.0 の一般提供を取り上げたほか、Gemma と TPU で EV 充電向けのリアルタイム音声エージェントを構築した lemonflow、Data Engineering Agent で BigQuery のストアド プロシージャを Dataform パイプラインに移行して実行時間を半減させた Vodafone Czech Republic、TCS の港湾ターミナル運用システム DynaPORT を AlloyDB と GKE に移行し DMS で 120 万行超のコードを異種移行した事例を紹介しています。残る 1 本は、Google Maps Platform の 1 年間のアップデートを総括するセミナー「GMP Roadshow」の告知で、2026 年 12 月 15 日 15:00〜17:00 に渋谷ストリームで開催されます (定員 100 名、無料、事前登録制)。
+"topics":
+  - "Conversational Analytics: Bigtable と Firestore に拡大 (プレビュー)、API と MCP 連携でデータ エージェントを組み込み可能"
+  - "ネットワーク: Google の自己修復型グローバル ネットワークの仕組み (容量計画、数秒での障害迂回、コントロール/データ プレーン分離)"
+  - "インフラ: GNN と LLM による障害診断 HardwareDx、QA 引き渡し時間を H100 で 28.3%・TPU で 25.1% 短縮"
+  - "セキュリティ: TEE と検証可能な MCP によるコンプライアンス エージェントのリファレンス実装 agentic compliance bridge をオープンソース公開"
+  - "パートナー: Gemini 向けオープンソースのデモ ジェネレーターで顧客デモを数分で構築"
+  - "TPU (日本語抄訳): KV キャッシュと重み転送を高速化する TPU Sync、KV 転送レイテンシ 90% 以上削減"
+  - "AlloyDB (日本語抄訳): AI 関数 ai.classify・ai.extract がプレビュー (google_ml_integration 1.6.1 以降、PostgreSQL 18)"
+  - "Apache Spark (日本語抄訳): Managed Service for Apache Spark 4.0 が一般提供 (Spark 4.2、Java 25、Python 3.13、Iceberg 1.12)"
+  - "事例 (日本語抄訳): lemonflow の EV 充電エージェント、Vodafone の Data Engineering Agent 活用、TCS DynaPORT の AlloyDB・GKE 移行"
+  - "イベント: GMP Roadshow を 2026 年 12 月 15 日に渋谷ストリームで開催 (定員 100 名、無料)"
