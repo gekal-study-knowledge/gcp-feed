@@ -1,0 +1,14 @@
+"date": "2026-12-05"
+"generated_at": "2026-12-05 06:00:53 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 6
+"sources":
+  - "google_cloud_ai_ml_blog"
+  - "google_cloud_blog"
+"overview": |
+  この日は 2 ソースから 6 本で、うち 2 本は Google Cloud Blog と AI/ML ブログの重複のため、実質 4 本です。Gemini に Neo4j Agent を加えてアカウント・人・システムの関係をグラフとして持たせ、Salesforce Sales Cloud や Workday の Sana など Google Cloud Marketplace の複数エージェントをまたぐ質問をマルチエージェント ワークフローで正確に解決する方法が紹介されました。GKE では、DDN と共同開発し GKE Managed Lustre CSI ドライバーで統合された Google Cloud Managed Lustre を使い、最大 10 TB/s のスループットでデータ読み込みやチェックポイント書き込みのボトルネックを解消し、学習・推論中の GPU や TPU の遊休を減らす顧客事例が取り上げられています。ほかに、フォワード デプロイド エンジニアリング (FDE) チームによる消費者向け AI エージェントのブランド セーフティ ガイド (ブランド ガイドラインの早期合意、決定的な制御と指示ベースの制御の使い分け、インシデント対応計画、安全レイヤーのレイテンシ考慮) と、バーレーンの BBK が地域で初めてコア バンキングを Google Cloud Universal Ledger (GCUL) と統合し、国際送金の決済を近代化した事例がありました。
+"topics":
+  - "AI エージェント: Gemini に Neo4j Agent でナレッジ・コンテキスト層を追加し、複数システムをまたぐ質問を解決"
+  - "ストレージ: GKE と Google Cloud Managed Lustre (最大 10 TB/s) で AI 学習・推論中のアクセラレーターの遊休を削減"
+  - "AI ガバナンス: FDE チームによる消費者向け AI エージェントのブランド セーフティ ガイド"
+  - "金融: バーレーンの BBK が地域初の Google Cloud Universal Ledger 統合で国際送金決済を近代化"
