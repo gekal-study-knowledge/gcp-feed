@@ -1,0 +1,12 @@
+"date": "2026-12-06"
+"generated_at": "2026-12-07 22:01:11 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 1
+"sources":
+  - "gcp_release_notes"
+"overview": |
+  この日はリリースノート 1 本のみで、Google SecOps の更新でした。Content Hub に Log Types and Parsers ページが加わり、サポートされるログタイプとパーサー (デフォルト、カスタム、パーサー拡張) を参照・検索・検査できるようになりました。パーサーの有無や取り込み状況で絞り込み、Grok・JSON・正規表現の解析ロジックの確認、カスタムパーサーの作成ができます。不具合修正として、Default Access Settings (Settings > Access Management > Group Mapping) で Environments に Select All を選ぶとプレースホルダーが保存されていた問題が直り、保存時に管理者の現在許可された環境に展開されるようになりました。以前に Select All (Current Environments) で保存した管理者は、リリース後に Default Access Settings を開いてもう一度 Save する必要があります。この修正は 2 段階で展開され、第 1 段階のリージョンは 2026 年 12 月 6 日、第 2 段階のリージョンは 2026 年 12 月 13 日に適用されます。また、調査と拡張版 Cases エクスペリエンスで粒度の細かい Cloud IAM 権限を設定できる機能がパブリックプレビューになりました。各ビューや操作に必要な権限だけを確認するため、権限の一部を持っていたユーザーがこれまで使えなかったビューや操作にアクセスできるようになる可能性があります。展開は 2026 年 12 月 6 日から 2027 年 1 月 17 日にかけて段階的に行われます。
+"topics":
+  - "Google SecOps: Content Hub に Log Types and Parsers ページ (ログタイプ・パーサーの参照、カスタムパーサー作成)"
+  - "Google SecOps 修正: Default Access Settings の Select All が正しく展開されるように。既存設定は再保存が必要、展開は 2026-12-06 と 2026-12-13 の 2 段階"
+  - "Google SecOps (パブリックプレビュー): 調査・Cases の粒度の細かい Cloud IAM 権限。既存ユーザーのアクセス範囲が広がる可能性、2026-12-06〜2027-01-17 に段階展開"
