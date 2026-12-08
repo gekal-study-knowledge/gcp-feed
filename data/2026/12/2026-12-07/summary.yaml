@@ -1,10 +1,21 @@
 "date": "2026-12-07"
-"generated_at": "2026-12-07 22:01:11 JST"
+"generated_at": "2026-12-08 22:02:23 JST"
 "generated_by": "AI (Claude Opus 5)"
-"article_count": 1
+"article_count": 2
 "sources":
+  - "gcp_release_notes"
   - "google_cloud_japan_blog"
 "overview": |
-  この日は Google Cloud 公式ブログ (日本) の導入事例 1 本で、日立パワーソリューションズが Gemini を使い、現場主導で AI エージェント開発を自走化した取り組みを紹介しています。受変電設備の保守現場ではモバイル機器の持ち込みが禁止されることが多く、紙で記録して帰社後に入力する二度手間や、技術伝承、猛暑下の出張者の安全管理が課題でした。マルチモーダル性能と、2025 年 10 月に発表された Google Cloud と日立製作所の戦略的アライアンスによる支援を理由に Gemini を採用し、2025 年 11 月から 2026 年 3 月にかけて 6 本部の約 150 名を対象にワークショップと週 1 回の伴走支援を実施しました。成果として、手書き書類を画像認識する AI エージェントで報告書作成時間が平均約 3 時間から約 1.5 時間に半減したほか、出張先の気温や熱中症警戒エリアを即座に把握するエージェント、回路図面の OCR で機器一覧を作るエージェント、VCB の保守前後の写真を比べて工具の置き忘れを検知するエージェントが作られました。ユースケース相談は 38 件、ライセンス保有者は全従業員の約 3 分の 1 にあたる 1,100 名に増え、BigQuery のデータを Gemini で分析する営業支援システムの実証実験も始まっています。
+  この日は 2 ソースから 2 本 (Google Cloud 公式ブログ (日本) 1 本、リリースノート 1 本) でした。リリースノートでは、BigQuery Studio、Colab Enterprise、Dataform の Git ブランチ処理にあったパストラバーサルの脆弱性が発見・修正されました (セキュリティ情報 GCP-2026-092)。Application Integration では、2026 年 12 月 7 日から Viewer (roles/viewer)、Reader (roles/reader)、Integrations Viewer (roles/integrations.viewer)、Support User (roles/iam.supportUser) のロールから integrations.templates.share / unshare / use 権限が外れ、これらのロールだけを持つプリンシパルはテンプレートの共有・共有解除・テンプレートからのインテグレーション作成・インポートで PERMISSION_DENIED になります。Application Integration Editor などの編集者以上のロールが必要です。Dialogflow CX では破壊的変更として、Flows.ImportFlow が書き込むすべての Webhook に Webhooks.CreateWebhook / UpdateWebhook と同じ完全な検証を行うようになり、HTTPS 以外の Webhook や OAuth token_endpoint の URL、不正な Secret Manager のシークレットバージョンのパス、リージョンをまたぐ Service Directory 設定、エージェントのシステム上限を超える設定があるとインポートが失敗します。Dialogflow ES の WeChat 統合は、受信する POST Webhook リクエストに signature、timestamp、nonce による SHA-1 署名検証を強制し、パラメータの欠落、5 分を超える時刻のずれ、不正な署名は HTTP 400 になります。Backup and DR はバージョン 11.0.17.520 以降で、アプライアンスとエージェントのセキュリティ強化、Jetty、Tomcat、Jackson、Guava、Bouncy Castle などのライブラリ更新、Oracle、Db2、MariaDB / MySQL、SAP MaxDB、SAP IQ、SAP ASE の不具合修正、Linux の CBT 対応カーネルの 88 種追加 (RHEL 8 / 9 / 10、Rocky Linux) を提供します。ほかに、Agent Registry のスタンドアロン スキル向け CMEK の一般提供 (us / eu ロケーション)、Bigtable のテーブルあたりの継続的マテリアライズド ビューの上限を 5 から 25 に引き上げ、Google SecOps の Azure Event Hub フィードでの Microsoft Entra ID (サービスプリンシパル) 認証の一般提供、Vertex AI Search の Agent Search で Google ナレッジグラフによるクエリ拡張 (プレビュー)、ログ・指標・トレースを集約するオブザーバビリティのベストプラクティス文書の追加がありました。ブログでは、日立パワーソリューションズが Gemini を使い、現場主導で AI エージェント開発を自走化した取り組みを紹介しています。受変電設備の保守現場ではモバイル機器の持ち込みが禁止されることが多く、紙で記録して帰社後に入力する二度手間や、技術伝承、猛暑下の出張者の安全管理が課題でした。マルチモーダル性能と、2025 年 10 月に発表された Google Cloud と日立製作所の戦略的アライアンスによる支援を理由に Gemini を採用し、2025 年 11 月から 2026 年 3 月にかけて 6 本部の約 150 名を対象にワークショップと週 1 回の伴走支援を実施しました。成果として、手書き書類を画像認識する AI エージェントで報告書作成時間が平均約 3 時間から約 1.5 時間に半減したほか、出張先の気温や熱中症警戒エリアを即座に把握するエージェント、回路図面の OCR で機器一覧を作るエージェント、VCB の保守前後の写真を比べて工具の置き忘れを検知するエージェントが作られました。ユースケース相談は 38 件、ライセンス保有者は全従業員の約 3 分の 1 にあたる 1,100 名に増え、BigQuery のデータを Gemini で分析する営業支援システムの実証実験も始まっています。
 "topics":
+  - "セキュリティ: BigQuery Studio / Colab Enterprise / Dataform の Git ブランチ処理のパストラバーサル脆弱性を修正 (GCP-2026-092)"
+  - "Application Integration (権限変更): 2026 年 12 月 7 日から Viewer などのロールでテンプレートの share / unshare / use が PERMISSION_DENIED に"
+  - "Dialogflow CX (破壊的変更): Flows.ImportFlow が Webhook を完全検証し、非 HTTPS URL などを含むとインポート失敗"
+  - "Dialogflow ES: WeChat 統合で SHA-1 署名検証を強制 (不備は HTTP 400)"
+  - "Backup and DR 11.0.17.520: セキュリティ強化、ライブラリ更新、各 DB の不具合修正、CBT 対応カーネル 88 種追加"
+  - "Agent Registry (GA): スタンドアロン スキルの CMEK (us / eu)"
+  - "Bigtable: 継続的マテリアライズド ビューの上限を 5 から 25 に"
+  - "Google SecOps (GA): Azure Event Hub フィードで Microsoft Entra ID 認証"
+  - "Vertex AI Search (プレビュー): Agent Search で Google ナレッジグラフによるクエリ拡張"
+  - "Cloud Observability: ログ・指標・トレースの集約に関するベストプラクティス文書"
   - "導入事例: 日立パワーソリューションズが Gemini で現場主導の AI エージェント開発を自走化 (報告書作成 約 3 時間→約 1.5 時間、ライセンス 1,100 名、BigQuery 活用の営業支援を実証中)"

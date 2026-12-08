@@ -1,0 +1,16 @@
+"date": "2026-12-08"
+"generated_at": "2026-12-08 22:02:23 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 6
+"sources":
+  - "google_cloud_ai_ml_blog"
+  - "google_cloud_blog"
+  - "google_cloud_japan_blog"
+"overview": |
+  この日は 3 ソースから 6 本ですが、英語の 2 本は Google Cloud Blog と AI & ML Blog に重複して載っており、実質 4 本でした。Gemini 4 Hydrogen と Gemini 4 Neon の活用状況を紹介する記事では、ローンチ数が Gemini 3 Pro の 2 倍を超え、リクエストの 75% 超がツール有効で実行されていると報告しています。複雑な調整は Neon、大量の実行は Hydrogen と組み合わせる使い方が広がり、Neon は競合のフロンティアモデルよりタスクあたりのコストが約 50〜80% 低く、Hydrogen は Gemini 3.8 Flash より 2.5 倍速くタスクを完了するとしています。セキュリティ用途では Fairwind Program の対象防御者が Gemini 4 Neon for cyber を使い (SEC-bench Pro 90.5%、CWE-bench v2 70.7%)、ほかの顧客は CodeMender で利用できます。両モデルは 100 万トークンのコンテキストで表計算、PDF、音声、動画を扱え、Neon は Vals Index で 70.9% を記録しました。Accenture、Salesforce、Palo Alto Networks、HubX などの声も紹介され、Gemini in Google Sheets への Hydrogen の展開 (英語、対象ビジネスプラン) も案内されています。もう 1 本は、BigQuery の Conversational Analytics (GA) で作ったノーコードのデータエージェントを、Conversational Analytics API で設定を JSON として Git に書き出し、Cloud Build で DEV / STG / PRD に昇格させ、Agent Registry に登録する CI/CD と AgentOps の手順です。日本語ブログでは、GKE 向けの Gemini プラットフォームの Agent Governance を詳しく解説しました。Agent Identity と Agent Registry による名前ベースのポリシー、Model Armor によるプロンプトやツールペイロードの検査、GKE アンビエント ネットワーキングを基盤にサイドカーなしで mTLS とポリシーを適用する Agent Gateway を組み合わせ、内向きのクライアント アクセスとクラスタ外への外向きアクセスはプレビュー、クラスタ内の東西トラフィックは限定公開プレビューです。Ray on GKE のオブザーバビリティの記事では、Ray ダッシュボードの Platform Events タブ (Ray 2.56 以降、2.58 で Pod 単位に拡張) で OOMKilled や FailedScheduling などを表示する機能、GPU の XID エラーなどノードとハードウェアの障害を Ray クラスタへ転送する機能 (GKE 1.36 以降で障害 GPU を特定)、Cloud TPU でのオンデマンド JAX プロファイリング、Cloud Logging での Ray ログの構造化が紹介されています。
+"topics":
+  - "Gemini 4: Hydrogen と Neon の活用事例 (ローンチ数は Gemini 3 Pro の 2 倍超、Neon はコスト約 50〜80% 減、Hydrogen は 3.8 Flash の 2.5 倍速)"
+  - "セキュリティ: Fairwind Program で Gemini 4 Neon for cyber (SEC-bench Pro 90.5%)、CodeMender での脆弱性修正"
+  - "BigQuery: ノーコードのデータエージェントを Git・Cloud Build・Agent Registry で CI/CD 化する AgentOps"
+  - "GKE (プレビュー): Agent Governance (Agent Identity / Registry、Model Armor、アンビエント ネットワーキング上の Agent Gateway)。東西トラフィックは限定公開プレビュー"
+  - "Ray on GKE: Platform Events タブ (Ray 2.56 / 2.58)、ハードウェア障害転送 (GKE 1.36 以降)、TPU の JAX プロファイリング、構造化ログ"
