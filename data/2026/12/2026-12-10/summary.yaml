@@ -1,0 +1,13 @@
+"date": "2026-12-10"
+"generated_at": "2026-12-10 08:08:18 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 4
+"sources":
+  - "google_cloud_blog"
+"overview": |
+  この日は Google Cloud Blog の 4 本で、Bigtable のトラフィック分析、エージェントの正確さを支えるメタデータ、レイクハウス間のデータ同期、公共部門での Gemini 活用が取り上げられました。Bigtable では、アクセスパターン (Bigtable access patterns) が Enterprise と Enterprise Plus エディションで一般提供となり、追加費用もオプトインも不要で利用できます。これまで運用メトリクスはリクエストをメソッド単位で集計していたため、ReadRows の 99 パーセンタイルレイテンシのアラートが鳴ったときに、単一行の参照が遅くなったのか、新しいスキャンのパターンが集計値を歪めているのかを見分けるにはクライアント側のロギングや分散トレースが必要でしたが、その切り分けができるようになります。メタデータでは、Open Knowledge Format (OKF) v0.3 とあわせて公開された OKF use cases の第 1 弾として、Apache Ossie (旧 OSI) のセマンティックモデルと OKF を併用するガイドが公開されました。セマンティックモデルがデータセット、リレーション、フィールド、指標の式を厳密に定義して同じ数値を毎回同じ方法で計算できるようにする一方、OKF はその定義の背景、つまりなぜその指標をそう定義したのか、どの分割が誤解を招く数値を生むのか、どのフィールドがプライバシーポリシーで制限されているのか、誰が承認したのかを記録する役割を担うとして、何をどちらに書き、どう結び付け、エージェントがどう使うべきかを具体例とともに示しています。データ基盤では、Delta Lake のレイクハウスと Apache Iceberg を基盤とする borderless Lakehouse の間でデータを同期する方法として、Apache Beam 上の Cloud Dataflow を使い、オートスケーリングと動的な作業再配分によって初回の一括移行とその後の継続的な変更データキャプチャ (CDC) を大規模かつ効率的に行う構成が解説されました。公共部門では、GenAI.mil での Gemini 提供開始から 1 年の実績が紹介されました。Department of War の Super Intelligence Office (旧 CDAO) が最初のエンタープライズ向けエージェント基盤として Google Cloud を選び、約 300 万人の職員が非機密の業務で使える基盤として始まったもので、現在はアクティブユーザーが 170 万人を超え、Gemini エージェントが 60 万件以上作られ、クエリは約 3 億件に達しています。提供開始以降もおおよそ月に 1 つのペースで機能が追加され、スライドや文書の生成、画像や Skills (自動化された再利用可能なエージェントワークフロー) の作成、Projects と Gemini Notebook でのチーム共同作業ができるようになっています。
+"topics":
+  - "Bigtable: アクセスパターンが Enterprise / Enterprise Plus で GA (追加費用・オプトイン不要)。ReadRows などのレイテンシをリクエストの形ごとに分解し、単一行参照の劣化と新しいスキャンの影響を切り分け"
+  - "メタデータ: Open Knowledge Format (OKF) v0.3 と OKF use cases の第 1 弾として Apache Ossie (旧 OSI) のセマンティックモデルとの併用ガイド (定義はセマンティックモデル、背景・誤解を招く分割・プライバシー制限・承認者は OKF)"
+  - "データ移行: Cloud Dataflow (Apache Beam) で Delta Lake と Iceberg ベースの borderless Lakehouse を同期、初回の一括移行と継続的な CDC をオートスケーリングと動的な作業再配分で処理"
+  - "公共部門: GenAI.mil の 1 年でアクティブユーザー 170 万人超、Gemini エージェント 60 万件超、クエリ約 3 億件、月 1 機能ペースの追加 (スライド・文書生成、画像、Skills、Projects、Gemini Notebook)"
