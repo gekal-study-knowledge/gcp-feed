@@ -1,0 +1,9 @@
+"entries":
+  "b0f056fb80372eee69653e83d19c9162":
+    "id": "b0f056fb80372eee69653e83d19c9162"
+    "title": "December 05, 2026"
+    "link": "https://docs.cloud.google.com/release-notes#December_05_2026"
+    "published": "2026-12-05 17:00:00"
+    "fetched": "2026-12-10 07:04:39"
+    "summary": "<h2 class=\"release-note-product-title\">Gemini Enterprise</h2>\n<h3>Feature</h3>\n<p><strong>Gemini Enterprise: Oracle NetSuite data store</strong></p>\n<p>The <a href=\"https://docs.cloud.google.com/gemini/enterprise/docs/connectors/oracle_netsuite\">Oracle NetSuite</a> data\nstore is generally available (GA) in Gemini Enterprise. You can connect Oracle\nNetSuite to search and read your NetSuite records, reports, saved searches, and\nFile Cabinet files, and, after an administrator enables them, to perform actions\nsuch as creating and updating records and uploading files.</p>\n<p>For more information, see <a href=\"https://docs.cloud.google.com/gemini/enterprise/docs/connectors/oracle_netsuite/set-up-data-store\">Set up an Oracle NetSuite data\nstore</a>.</p>"
+"last_updated": "2026-12-10 07:04:39 JST"
