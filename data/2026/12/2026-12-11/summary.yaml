@@ -1,0 +1,19 @@
+"date": "2026-12-11"
+"generated_at": "2026-12-11 22:02:45 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 10
+"sources":
+  - "google_cloud_ai_ml_blog"
+  - "google_cloud_blog"
+  - "google_cloud_japan_blog"
+"overview": |
+  この日は 3 ソースから 10 本 (Google Cloud Blog 7 本、AI & Machine Learning Blog 1 本、Google Cloud Japan Blog 2 本) で、Looker と Antigravity の連携記事は 2 つのブログに重複して掲載されたため内容としては 9 本です。エージェントのデータ基盤、エージェントのセキュリティとアーキテクチャ、データ処理の 1 年の振り返りが中心でした。Looker では、Antigravity Marketplace の Looker プラグインが一般提供となり、これまでローカルの MCP サーバーバイナリの実行、静的な API クライアント ID とシークレットの設定、looker-skills リポジトリのクローンと登録、手動での更新という 4 つの手順が必要だったところを、1 回のインストールでブラウザベースの OAuth によりマネージドの Looker MCP サーバーに接続し、オープンソースの looker-skills から専用スキルを読み込めるようになりました。エージェントがウェアハウスに直接 SQL を書くと LookML の指標や結合、行レベルのアクセス制御を迂回してしまう問題を、セマンティックレイヤー経由にすることで解消します。SAP 向けでは Google Cloud Cortex Framework 7.1 を発表し、新しい Operational Data Engine (ODE) のプレビュープログラムの申し込みを開始しました。SAP ERP、Salesforce などの CRM、工場や倉庫のエッジのテレメトリーに分散したデータを事前構成済みのデータプロダクトとしてつなぎ、Gemini エージェントを素早く作れるようにするものです。Dataflow の 2026 年の振り返りでは、NVIDIA RTX PRO 6000 Blackwell GPU を搭載した G4 VM への対応 (96 GB の GPU メモリー、1.6 TB/s の帯域) で 70B パラメータ超のモデルをジョブ内で推論できるようになったことや、vLLM Model Manager への対応など RunInference の強化、ストリーミングの耐障害性、計算資源の柔軟性、オープンなレイクハウスへの取り込みの改善がまとめられました。BigQuery では、エージェントが短時間に大量の並列クエリを発行しては推論のために止まるという突発的な負荷に対し、今年発表した fluid scaling で費用対効果よく対応する方法が解説されました。セキュリティでは、エージェントのスキルに潜むプロンプトインジェクション、認証情報の窃取、不正なシステムアクセスといった「認知的な脅威」を検出する VirusTotal Skills Scan が導入され、Gemini モデルと安全性分類器による多モデルの意味的推論で判定し、Google Threat Intelligence と Wiz の全顧客がすぐに使えるとしています。公共部門向けには、エージェント時代のセキュリティは後付けでなく最初から組み込むべきだとし、theCUBE と ECI Research との調査で自律的な脅威検出と対応を導入できた公共機関は 12% にとどまると紹介しました。アーキテクチャでは、エージェントの推論ループ (頭脳) とツールを実行するサンドボックス (手足、gVisor や microVM ベースのコンテナ) の配置や信頼境界をまたぐ受け渡しのパターンを比較し、Agent Substrate と Agent Executor (AX) で単一の Kubernetes 基盤に実装する方法を示しています。日本語ブログ 2 本は米国記事の抄訳で、障害時に複数のレイヤーが連携して復旧する Google の自己修復型グローバルネットワークの仕組みと、12 月 2 日に米国国家安全保障局 (NSA) がポスト量子暗号 (PQC) への移行加速を促すガイダンスを出したことを受け、ハイブリッド PQC、暗号アジリティ、鍵のローテーションといった企業の備えを解説しています。Google は PQC への移行タイムラインを 2029 年に前倒ししたとしています。
+"topics":
+  - "Looker: Antigravity Marketplace の Looker プラグインが GA (マネージド Looker MCP サーバーに OAuth で接続、looker-skills を自動読み込み、ローカルバイナリ不要)"
+  - "SAP・データ: Cortex Framework 7.1 と Operational Data Engine (ODE) のプレビュープログラム募集開始"
+  - "Dataflow: 2026 年の振り返り (G4 VM の RTX PRO 6000 Blackwell で 70B 超モデルの推論、RunInference の vLLM 対応、ストリーミングの耐障害性)"
+  - "BigQuery: エージェントの突発的なクエリ負荷に fluid scaling で費用対効果よく対応"
+  - "セキュリティ: VirusTotal Skills Scan でエージェントスキルの悪意を検出 (Google Threat Intelligence・Wiz の顧客向けに提供開始)、公共部門で自律的な脅威検出を導入済みは 12%"
+  - "アーキテクチャ: エージェントの推論ループとサンドボックスの配置パターン、Agent Substrate と Agent Executor (AX)"
+  - "ネットワーク (日本語抄訳): 自己修復型グローバルネットワークの仕組み"
+  - "暗号 (日本語抄訳): NSA の PQC 移行ガイダンス (12 月 2 日) を受けた企業の備え、Google は移行タイムラインを 2029 年に前倒し"
