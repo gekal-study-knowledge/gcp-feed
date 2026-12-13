@@ -1,0 +1,9 @@
+"entries":
+  "4fefbea16a0ca371e2d340c4d7b56fb1":
+    "id": "4fefbea16a0ca371e2d340c4d7b56fb1"
+    "title": "December 13, 2026"
+    "link": "https://docs.cloud.google.com/release-notes#December_13_2026"
+    "published": "2026-12-13 17:00:00"
+    "fetched": "2026-12-14 05:56:28"
+    "summary": "<h2 class=\"release-note-product-title\">Google SecOps</h2>\n<h3>Feature</h3>\n<p><strong>Self-service migration of custom SOAR API calls to the Chronicle API</strong></p>\n<p>Google SecOps now provides enhanced capabilities to perform self-service migration of custom API calls in SOAR custom integrations. Migrating these calls lets your custom code continue operating securely after the legacy SOAR API is decommissioned on March 31, 2027, with granular IAM control over API access.</p>\n<p>For more information, see <a href=\"https://docs.cloud.google.com/chronicle/docs/soar/admin-tasks/advanced/api-migration-guide#migrate-custom-api-calls\">Migrate custom API calls to the Chronicle API</a>.</p>"
+"last_updated": "2026-12-14 05:56:28 JST"
