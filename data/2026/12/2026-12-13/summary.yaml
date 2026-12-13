@@ -1,0 +1,10 @@
+"date": "2026-12-13"
+"generated_at": "2026-12-14 06:00:49 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 1
+"sources":
+  - "gcp_release_notes"
+"overview": |
+  この日は Google Cloud のリリースノート 1 本で、Google SecOps の更新だけでした。Google SecOps では、SOAR のカスタム統合で使っているカスタム API 呼び出しを Chronicle API へセルフサービスで移行する機能が強化されました。移行しておけば、従来の SOAR API が 2027 年 3 月 31 日に廃止された後もカスタムコードを安全に動かし続けられ、API へのアクセスを IAM で細かく制御できるようになります。詳しくは「Migrate custom API calls to the Chronicle API」のドキュメントにまとめられています。
+"topics":
+  - "Google SecOps: SOAR カスタム統合のカスタム API 呼び出しを Chronicle API へセルフサービスで移行する機能を強化 (従来の SOAR API は 2027 年 3 月 31 日に廃止、移行後は IAM で API アクセスを細かく制御)"
