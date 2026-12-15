@@ -1,0 +1,17 @@
+"date": "2026-12-15"
+"generated_at": "2026-12-15 22:02:00 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 7
+"sources":
+  - "google_cloud_blog"
+  - "google_cloud_japan_blog"
+"overview": |
+  この日は 2 ソースから 7 本。Google Cloud ブログでは、Dataflow Streaming のシャッフルで Streaming Engine のバックエンドワーカー間のメッセージ配信 (RPC の集約) とステートコミット (遅いキーの分離) を作り直し、既定で有効になってシャッフルのオーバーヘッドやメモリスパイク、テールレイテンシを抑えた仕組みが解説された。また GKE の granular NAT により、プロキシ群を用意せずに Namespace ごとに予測可能な送信元 IP を割り当てられることが紹介された。Japan ブログでは、スタメンがエンゲージメントプラットフォーム「TUNAG」の中核となるモノリスを伴走支援プログラム TAP と AI エージェントを活用して約 2.5 か月で Google Cloud (Cloud Run、Cloud SQL Enterprise Plus など) に移行した事例 (2026 年 10 月移行) のほか、BigQuery データエージェントを Git と Cloud Build で CI/CD 化し Agent Registry に登録する AgentOps ブループリント、レイヤ構造の SVG 出力や部分編集に対応した画像モデル Nano Banana 3 の紹介、州の医療機関が業界別ソリューションと Gemini エージェントで複雑なワークフローに対応する方法、Google Maps Platform の地理空間分析データセット (Places Insights、Roads Management Insights、Street View Insights) を自然言語で試せる Geospatial Analytics Playground の抄訳が掲載された。
+"topics":
+  - "データ処理: Dataflow Streaming のシャッフル配信とステートコミットを再構築 (既定で有効、コード変更不要)"
+  - "ネットワーク: GKE granular NAT で Namespace ごとに予測可能な送信元 IP を割り当て"
+  - "導入事例: スタメンが TUNAG の中核モノリスを TAP と AI エージェントで約 2.5 か月で Google Cloud に移行"
+  - "AgentOps: BigQuery データエージェントを Git / Cloud Build で CI/CD 化し Agent Registry に登録"
+  - "生成 AI: Nano Banana 3 (部分編集、レイヤ分割、編集可能テキスト付き SVG 出力)"
+  - "公共: 州の医療機関が Gemini エージェントと業界別ソリューションでワークフローに対応"
+  - "地理空間: Geospatial Analytics Playground で Places / Roads Management / Street View Insights を AI で探索"
