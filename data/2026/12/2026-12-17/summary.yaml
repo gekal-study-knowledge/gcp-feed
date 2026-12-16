@@ -1,0 +1,12 @@
+"date": "2026-12-17"
+"generated_at": "2026-12-17 06:01:38 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 1
+"sources":
+  - "google_cloud_blog"
+"overview": |
+  この日は 1 ソースから 1 本で、Google Cloud ブログが公共部門と高等教育の研究機関がハイパフォーマンスコンピューティング、BigQuery、Gemini を使ってデータから結論までの時間 (time-to-science) を数年から数週間に縮めている事例を紹介した。Vera C. Rubin 天文台は Google Public Sector と組んで 500 PB に及ぶ夜空のデータセットを管理し、BigQuery で毎晩 15 TB の自動処理データを世界の 30,000 人の研究者にすぐ提供しており、以前は数か月かかったクエリを数秒で実行できる。Google Public Sector は Genesis Mission に 4,000 万ドルを拠出し、エージェント向けに最適化した HPC と Gemini モデルを学術機関や国の研究機関に提供して気候、ゲノム、材料科学のシミュレーションを支える。Uniformed Services University of the Health Sciences (USU) の Surgical Critical Care Initiative (SC2i) は Gemini と BigQuery でバイオマーカーの発見を加速し、創の閉鎖時期を予測する意思決定支援ツール WounDx で術後合併症の発生率を 57% 減らした。
+"topics":
+  - "公共・研究: Vera C. Rubin 天文台が BigQuery で 500 PB のデータを管理し毎晩 15 TB を 30,000 人の研究者に提供"
+  - "公共・研究: Google Public Sector が Genesis Mission に 4,000 万ドルを拠出し HPC と Gemini を研究機関に提供"
+  - "医療: USU の SC2i が Gemini と BigQuery で WounDx を構築し術後合併症を 57% 削減"

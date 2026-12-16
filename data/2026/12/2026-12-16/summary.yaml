@@ -1,15 +1,16 @@
 "date": "2026-12-16"
-"generated_at": "2026-12-16 22:03:43 JST"
+"generated_at": "2026-12-17 06:01:38 JST"
 "generated_by": "AI (Claude Opus 5)"
-"article_count": 11
+"article_count": 12
 "sources":
   - "google_cloud_ai_ml_blog"
   - "google_cloud_blog"
   - "google_cloud_japan_blog"
 "overview": |
-  この日は 3 ソースから 11 本 (Google Cloud ブログ 6 本、AI & Machine Learning ブログ 2 本、Japan ブログ 3 本) で、AI & ML ブログの 2 本は Google Cloud ブログと同じ記事。ネットワークでは、Cloud NAT の送信元ベースの NAT ルールがパブリック NAT で一般提供、プライベート NAT でプレビューとなり、1 つのマネージドゲートウェイで内部の送信元 IP 範囲を専用の外部 IP やプライベート NAT サブネットに決定的に割り当てられるようになった (プロキシ VM やゲートウェイの乱立なしにテナントごとの許可リスト対応が可能)。エージェント開発では、Gemini プラットフォーム向け Agents CLI が v1.15.0 から独立した拡張カタログ (GitHub の google/agents-cli-extensions、PyPI の google-agents-cli-extensions) を持ち、LangChain / LangGraph と Claude Agent SDK の実験的テンプレートや、デプロイ前のガバナンスフックをフォークせずに CI/CD で固定できることが紹介され、v1.17.0 では agents-cli setup が入れるコーディングエージェント向けスキルを 54% 短くフレームワーク非依存に書き直した。Snap は GKE 上の同じ 8 GPU の H100 ノードで、動画推薦用の生成リトリーバルモデル (Qwen3-0.6B) の強化学習のステップ時間を 53.4 秒から 19.9 秒に短縮 (2.68 倍) した。ほかに、AI クローラーが JavaScript の SPA を空ページとして読む問題などへの対処で Web サイトを AI 回答エンジンに読ませる方法、埋め込みベクトルのコサイン距離で意図を照合しトークン消費を抑えるセマンティックキャッシュ、Google Maps Platform の地理空間分析データセットを BigQuery で AI エージェントとスキル (ADK) から問い合わせる方法が公開された。Japan ブログでは、Google Cloud 公式ユーザー会 Jagu'e'r (約 6,000 名・1,600 社以上) が年次技術交流会「Jagu'e'r Camp '27」を 2027 年 1 月 15 日にハイブリッドで開催し非会員も参加可能とすることと Jagu'e'r Award 2026 のファイナリスト 8 名、TEE と検証可能な MCP を組み合わせた機密エージェントで GDPR や EU AI 規則への継続的なコンプライアンスを支えるオープンソースのエージェント型コンプライアンスブリッジ、最大 10 TB/秒のスループットと 80.1 PiB までの単一 POSIX 名前空間を持つ Managed Lustre を GKE で使い AI のトレーニングと推論でアクセラレータを稼働させ続ける事例が掲載された。
+  この日は 3 ソースから 12 本 (Google Cloud ブログ 7 本、AI & Machine Learning ブログ 2 本、Japan ブログ 3 本) で、AI & ML ブログの 2 本は Google Cloud ブログと同じ記事。ネットワークでは、Cloud NAT の送信元ベースの NAT ルールがパブリック NAT で一般提供、プライベート NAT でプレビューとなり、1 つのマネージドゲートウェイで内部の送信元 IP 範囲を専用の外部 IP やプライベート NAT サブネットに決定的に割り当てられるようになった (プロキシ VM やゲートウェイの乱立なしにテナントごとの許可リスト対応が可能)。エージェント開発では、Gemini プラットフォーム向け Agents CLI が v1.15.0 から独立した拡張カタログ (GitHub の google/agents-cli-extensions、PyPI の google-agents-cli-extensions) を持ち、LangChain / LangGraph と Claude Agent SDK の実験的テンプレートや、デプロイ前のガバナンスフックをフォークせずに CI/CD で固定できることが紹介され、v1.17.0 では agents-cli setup が入れるコーディングエージェント向けスキルを 54% 短くフレームワーク非依存に書き直した。Snap は GKE 上の同じ 8 GPU の H100 ノードで、動画推薦用の生成リトリーバルモデル (Qwen3-0.6B) の強化学習のステップ時間を 53.4 秒から 19.9 秒に短縮 (2.68 倍) した。ほかに、AI クローラーが JavaScript の SPA を空ページとして読む問題などへの対処で Web サイトを AI 回答エンジンに読ませる方法、埋め込みベクトルのコサイン距離で意図を照合しトークン消費を抑えるセマンティックキャッシュ、Google Maps Platform の地理空間分析データセットを BigQuery で AI エージェントとスキル (ADK) から問い合わせる方法が公開された。ソブリンクラウドでは、フランスの S3NS による PREMI3NS ブループリントに続き、ドイツのベルリン・ブランデンブルク地域の専用・分離データセンターで Google Cloud Dedicated が運用移行フェーズに入り、2027 年の一般提供に先立つ早期アクセス運用を始めた。運用と管理の権限は S3NS ブランドで運営する Thales Secure Cloud Deutschland GmbH に移り、Google の担当者はデータセンターへの物理アクセスも顧客データ・ワークロードへの論理アクセスも持たず、Thales が暗号のルートオブトラスト、境界制御、継続的なアクセス監査を独自に検証する。Japan ブログでは、Google Cloud 公式ユーザー会 Jagu'e'r (約 6,000 名・1,600 社以上) が年次技術交流会「Jagu'e'r Camp '27」を 2027 年 1 月 15 日にハイブリッドで開催し非会員も参加可能とすることと Jagu'e'r Award 2026 のファイナリスト 8 名、TEE と検証可能な MCP を組み合わせた機密エージェントで GDPR や EU AI 規則への継続的なコンプライアンスを支えるオープンソースのエージェント型コンプライアンスブリッジ、最大 10 TB/秒のスループットと 80.1 PiB までの単一 POSIX 名前空間を持つ Managed Lustre を GKE で使い AI のトレーニングと推論でアクセラレータを稼働させ続ける事例が掲載された。
 "topics":
   - "ネットワーク: Cloud NAT の送信元ベース NAT ルールがパブリック NAT で一般提供、プライベート NAT でプレビュー"
+  - "ソブリンクラウド: ドイツの Google Cloud Dedicated が運用移行フェーズで早期アクセス開始 (一般提供は 2027 年)、運用を Thales Secure Cloud Deutschland (S3NS) に移管"
   - "エージェント開発: Agents CLI の拡張カタログで LangGraph / Claude Agent SDK テンプレートとカスタムフックを利用、v1.17.0 でスキルを 54% 短縮"
   - "事例: Snap が GKE の同じ H100 8 GPU ノードで強化学習のステップ時間を 2.68 倍短縮 (53.4 秒 → 19.9 秒)"
   - "生成 AI: セマンティックキャッシュでトークン使用量を最適化、Web サイトを AI クローラーに読みやすくする方法"
