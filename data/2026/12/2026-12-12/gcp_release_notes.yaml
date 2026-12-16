@@ -1,0 +1,9 @@
+"entries":
+  "ec70d53ea94ea4be40ef90f5690d4e08":
+    "id": "ec70d53ea94ea4be40ef90f5690d4e08"
+    "title": "December 12, 2026"
+    "link": "https://docs.cloud.google.com/release-notes#December_12_2026"
+    "published": "2026-12-12 17:00:00"
+    "fetched": "2026-12-16 12:29:07"
+    "summary": "<h2 class=\"release-note-product-title\">Security Command Center</h2>\n<h3>Change</h3>\n<p>Security Command Center enforces an update throttle limit of 1 update every 15 seconds per\nfinding ID to maintain system stability. Requests from finding producers that\nexceed this threshold are throttled. For more information, see\n<a href=\"https://docs.cloud.google.com/security-command-center/docs/concepts-scan-latency-overview#finding-update-throttle\">Finding update throttle</a>\nand <a href=\"https://docs.cloud.google.com/security-command-center/quotas#content-limits\">Quotas and limits</a>.</p>"
+"last_updated": "2026-12-16 12:29:07 JST"
