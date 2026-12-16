@@ -1,17 +1,29 @@
 "date": "2026-12-15"
-"generated_at": "2026-12-15 22:02:00 JST"
+"generated_at": "2026-12-16 22:03:42 JST"
 "generated_by": "AI (Claude Opus 5)"
-"article_count": 7
+"article_count": 10
 "sources":
+  - "gcp_release_notes"
   - "google_cloud_blog"
   - "google_cloud_japan_blog"
 "overview": |
-  この日は 2 ソースから 7 本。Google Cloud ブログでは、Dataflow Streaming のシャッフルで Streaming Engine のバックエンドワーカー間のメッセージ配信 (RPC の集約) とステートコミット (遅いキーの分離) を作り直し、既定で有効になってシャッフルのオーバーヘッドやメモリスパイク、テールレイテンシを抑えた仕組みが解説された。また GKE の granular NAT により、プロキシ群を用意せずに Namespace ごとに予測可能な送信元 IP を割り当てられることが紹介された。Japan ブログでは、スタメンがエンゲージメントプラットフォーム「TUNAG」の中核となるモノリスを伴走支援プログラム TAP と AI エージェントを活用して約 2.5 か月で Google Cloud (Cloud Run、Cloud SQL Enterprise Plus など) に移行した事例 (2026 年 10 月移行) のほか、BigQuery データエージェントを Git と Cloud Build で CI/CD 化し Agent Registry に登録する AgentOps ブループリント、レイヤ構造の SVG 出力や部分編集に対応した画像モデル Nano Banana 3 の紹介、州の医療機関が業界別ソリューションと Gemini エージェントで複雑なワークフローに対応する方法、Google Maps Platform の地理空間分析データセット (Places Insights、Roads Management Insights、Street View Insights) を自然言語で試せる Geospatial Analytics Playground の抄訳が掲載された。
+  この日は 3 ソースから 10 本 (リリースノート 1 本、Google Cloud ブログ 3 本、Japan ブログ 6 本)。Google Cloud ブログでは、Dataflow Streaming のシャッフルで Streaming Engine のバックエンドワーカー間のメッセージ配信 (RPC の集約) とステートコミット (遅いキーの分離) を作り直し、既定で有効になってシャッフルのオーバーヘッドやメモリスパイク、テールレイテンシを抑えた仕組みが解説された。また GKE の granular NAT により、プロキシ群を用意せずに Namespace ごとに予測可能な送信元 IP を割り当てられることが紹介された。さらに、Gemini とオープンソースの制約ソルバー Z3 を組み合わせ、150 を超える製品と数万のコードサンプルを抱える Google Cloud ドキュメントの割り当て値の不整合やファイアウォール例の抜けといった不具合を出荷前に検出するドキュメントチェッカーの記事も追加された。Japan ブログでは、スタメンがエンゲージメントプラットフォーム「TUNAG」の中核となるモノリスを伴走支援プログラム TAP と AI エージェントを活用して約 2.5 か月で Google Cloud (Cloud Run、Cloud SQL Enterprise Plus など) に移行した事例 (2026 年 10 月移行) のほか、BigQuery データエージェントを Git と Cloud Build で CI/CD 化し Agent Registry に登録する AgentOps ブループリント、レイヤ構造の SVG 出力や部分編集に対応した画像モデル Nano Banana 3 の紹介、州の医療機関が業界別ソリューションと Gemini エージェントで複雑なワークフローに対応する方法、Google Maps Platform の地理空間分析データセット (Places Insights、Roads Management Insights、Street View Insights) を自然言語で試せる Geospatial Analytics Playground の抄訳が掲載され、Gemini 4 Hydrogen と Neon の活用事例 (リクエストの 75% 以上がツール有効、Neon は競合フロンティアモデルよりタスクあたりのコストが約 50〜80% 低く、Hydrogen は Gemini 3.8 Flash より 2.5 倍速い) の抄訳も加わった。リリースノートでは破壊的変更と廃止予定が多い。Google Cloud CLI 596.0.0 は Python 3.10 のサポートを終了し最小バージョンを Python 3.11 とし、32 ビットプラットフォームのサポートを 2027 年 1 月末までに終了、2027 年 2 月からは CLOUDSDK_PYTHON などの環境変数にかかわらず管理対象の Python インタープリターのみを使う。gcloud data-catalog の entries、entry-groups、tag-templates、tags、search の各コマンドは削除され gcloud dataplex に置き換えとなり、bq の --s3_service_directory_service フラグの削除、Cluster Director の import / export の検証強化もあった。bq では資格情報のリダクションや再開可能アップロード URL の検査などセキュリティ面の修正が多数入った。Cloud Scheduler は Pub/Sub を対象とするジョブの旧認証方式を廃止し、2027 年 1 月 19 日から Cloud Scheduler サービスエージェントでのみ認証する (roles/cloudscheduler.serviceAgent があれば対応不要)。Carbon Footprint はデータ精度のため Web Risk (2026 年 1 月分から) と Chrome Enterprise Premium (2026 年 5 月分から) を対象サービスから一時的に遡及除外し、BigQuery エクスポート利用者は手動でバックフィルが必要 (Web Risk は 2026-02-14〜2026-11-16、Chrome Enterprise Premium は 2026-06-14〜2026-11-16)。GKE の既知の問題は 2 件で、1 つは GKE 1.37 の Container-Optimized OS ノード 1.37.1-gke.3011000〜1.37.3-gke.1214000 で、C3・C4・N4・A3・A4 など第 3 世代以降の gVNIC マシンファミリーや IO オフロード TPU ノードプールのハードウェア GRO によりチェックサムが壊れ、他ノードの Pod に転送されるマルチパケット TCP トラフィックが黙って破棄される恐れがある問題 (1.37.3-gke.1303000 以降へのアップグレードか ethtool -K eth0 rx-gro-hw off で回避、影響バージョンへの自動アップグレードは停止)。もう 1 つは 180 vCPU 以上の TPU / GPU ノードで gcsfusecsi-node と pdcsi-node の Go コンテナが GOMAXPROCS を制限せず OOMKilled を繰り返す問題で、1.37.2-gke.1325000 以降などで修正された。Container-Optimized OS は cos-133、cos-129、cos-125、cos-121、cos-beta-138 を更新し、containerd・docker・kubernetes などの CVE-2026-128085、runc の CVE-2026-61801、CVE-2026-81870、openssh の CVE-2026-106586 / CVE-2026-106582 / CVE-2026-73281 / CVE-2026-106552、glibc の CVE-2026-6791 などを修正し、cos-beta-138 では Linux カーネルの AF_ALG を無効化する破壊的変更が入った。新機能としては、Decisions API と Gemini Decision 2 (gemini-decision-2) のプレビュー (1〜1,000 件の質問を出力トークン 0 で一括評価)、Harbor サンドボックスでの環境ベースのエージェント評価 (プレビュー)、Gemini Team と Google Workspace 向けの Google Antigravity、Cloud SQL for SQL Server の MSDTC 一般提供、Spanner Graph アルゴリズムの一般提供、Compute Engine の HPN toolkit (Cloud RDMA ドライバー) の一般提供、BigQuery のコミットメントと予約のエディションをその場でアップグレード (プレビュー)、Connectivity Tests の Cloud Run ワーカープール対応、Apigee API hub の AI パフォーマンスダッシュボードへのセマンティックキャッシュと Model Armor のメトリクス追加 (API insights は Insights に改称しダッシュボードを統合、MCP トラフィックは API performance から除外) があった。Google Distributed Cloud (software only) for VMware / bare metal 1.36.400-gke.397 も公開され containerd を 2.3 に上げた。
 "topics":
+  - "Cloud SDK 596.0.0 (破壊的変更): Python 3.10 のサポート終了 (最小 3.11)、32 ビット版は 2027 年 1 月末で終了、2027 年 2 月から管理対象 Python のみ使用、gcloud data-catalog コマンド群を削除し gcloud dataplex へ"
+  - "Cloud Scheduler (廃止): Pub/Sub 対象ジョブの旧認証方式を廃止、2027-01-19 からサービスエージェントのみで認証"
+  - "Carbon Footprint: Web Risk (2026 年 1 月分〜) と Chrome Enterprise Premium (2026 年 5 月分〜) を遡及除外、BigQuery エクスポートは手動バックフィルが必要"
+  - "GKE 既知の問題: 1.37 の COS ノード (1.37.1-gke.3011000〜1.37.3-gke.1214000) で第 3 世代以降の gVNIC のハードウェア GRO によりマルチパケット TCP が破棄される恐れ、1.37.3-gke.1303000 以降で修正"
+  - "GKE 既知の問題: 180 vCPU 以上のノードで Cloud Storage FUSE / PD CSI ドライバーのコンテナが OOMKilled、1.37.2-gke.1325000 以降などで修正"
+  - "Container-Optimized OS: CVE-2026-128085 (containerd ほか)、CVE-2026-61801 (runc)、CVE-2026-81870、openssh の CVE-2026-106586 / CVE-2026-106582 / CVE-2026-73281 / CVE-2026-106552、glibc の CVE-2026-6791 などを修正、cos-beta-138 で AF_ALG を無効化 (破壊的変更)"
+  - "Gemini Enterprise Agent Platform: Decisions API と Gemini Decision 2 (プレビュー)、Harbor サンドボックスでの環境ベースのエージェント評価 (プレビュー)"
+  - "Gemini Enterprise: Google Antigravity を Gemini Team と対象の Google Workspace プランで提供"
+  - "一般提供: Cloud SQL for SQL Server の MSDTC、Spanner Graph アルゴリズム、Compute Engine の HPN toolkit (Cloud RDMA)"
+  - "その他のリリース: BigQuery の予約エディションのその場アップグレード (プレビュー)、Connectivity Tests の Cloud Run ワーカープール対応、Apigee API hub の Insights 改称と AI ダッシュボード拡充、Google Distributed Cloud 1.36.400-gke.397"
   - "データ処理: Dataflow Streaming のシャッフル配信とステートコミットを再構築 (既定で有効、コード変更不要)"
   - "ネットワーク: GKE granular NAT で Namespace ごとに予測可能な送信元 IP を割り当て"
+  - "ドキュメント品質: Gemini と制約ソルバー Z3 で技術文書の不具合を出荷前に検出"
   - "導入事例: スタメンが TUNAG の中核モノリスを TAP と AI エージェントで約 2.5 か月で Google Cloud に移行"
   - "AgentOps: BigQuery データエージェントを Git / Cloud Build で CI/CD 化し Agent Registry に登録"
-  - "生成 AI: Nano Banana 3 (部分編集、レイヤ分割、編集可能テキスト付き SVG 出力)"
+  - "生成 AI: Nano Banana 3 (部分編集、レイヤ分割、編集可能テキスト付き SVG 出力)、Gemini 4 Hydrogen と Neon の活用事例"
   - "公共: 州の医療機関が Gemini エージェントと業界別ソリューションでワークフローに対応"
   - "地理空間: Geospatial Analytics Playground で Places / Roads Management / Street View Insights を AI で探索"
