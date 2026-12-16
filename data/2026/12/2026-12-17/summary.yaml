@@ -1,12 +1,20 @@
 "date": "2026-12-17"
-"generated_at": "2026-12-17 06:01:38 JST"
+"generated_at": "2026-12-17 08:04:22 JST"
 "generated_by": "AI (Claude Opus 5)"
-"article_count": 1
+"article_count": 9
 "sources":
+  - "google_cloud_ai_ml_blog"
   - "google_cloud_blog"
 "overview": |
-  この日は 1 ソースから 1 本で、Google Cloud ブログが公共部門と高等教育の研究機関がハイパフォーマンスコンピューティング、BigQuery、Gemini を使ってデータから結論までの時間 (time-to-science) を数年から数週間に縮めている事例を紹介した。Vera C. Rubin 天文台は Google Public Sector と組んで 500 PB に及ぶ夜空のデータセットを管理し、BigQuery で毎晩 15 TB の自動処理データを世界の 30,000 人の研究者にすぐ提供しており、以前は数か月かかったクエリを数秒で実行できる。Google Public Sector は Genesis Mission に 4,000 万ドルを拠出し、エージェント向けに最適化した HPC と Gemini モデルを学術機関や国の研究機関に提供して気候、ゲノム、材料科学のシミュレーションを支える。Uniformed Services University of the Health Sciences (USU) の Surgical Critical Care Initiative (SC2i) は Gemini と BigQuery でバイオマーカーの発見を加速し、創の閉鎖時期を予測する意思決定支援ツール WounDx で術後合併症の発生率を 57% 減らした。
+  この日は 2 ソースから 9 本だが、1 本は Google Cloud ブログと AI & Machine Learning ブログに重複して掲載されたため実質 8 本。Google Cloud ブログは公共部門と高等教育の研究機関がハイパフォーマンスコンピューティング、BigQuery、Gemini を使ってデータから結論までの時間 (time-to-science) を数年から数週間に縮めている事例を紹介した。Vera C. Rubin 天文台は Google Public Sector と組んで 500 PB に及ぶ夜空のデータセットを管理し、BigQuery で毎晩 15 TB の自動処理データを世界の 30,000 人の研究者にすぐ提供しており、以前は数か月かかったクエリを数秒で実行できる。Google Public Sector は Genesis Mission に 4,000 万ドルを拠出し、エージェント向けに最適化した HPC と Gemini モデルを学術機関や国の研究機関に提供して気候、ゲノム、材料科学のシミュレーションを支える。Uniformed Services University of the Health Sciences (USU) の Surgical Critical Care Initiative (SC2i) は Gemini と BigQuery でバイオマーカーの発見を加速し、創の閉鎖時期を予測する意思決定支援ツール WounDx で術後合併症の発生率を 57% 減らした。さらに、7 本が遅れて届いた。Google Antigravity では Swarm (/swarm) と Orchestrator が Google Cloud の顧客向けに提供開始となり、深さと速さのバランスを取る最新モデル Gemini 4 Neon とあわせて、チームのクォータを使い切ったりセキュリティレビューを呼び込んだりせずに新しいマルチエージェントのワークフローやフロンティアモデルを試せるようにするものだとしている。分析では、AI の洞察を実際の業務システムの変更につなげるために 1 つのセマンティックモデルを使う考え方が示された。今のエージェントは中西部で配送が遅れた理由や返金が急増した理由を数秒で答えられても、そこから何を変えれば安全かの判断と実行、数週間後の効果確認は人が複数のツールを行き来して行う必要がある、という課題を扱っている。Oracle データベースとの接続では、オープンソースの Agent Development Kit (ADK) で作った 1 つの Gemini オーケストレーターが 4 つのサブエージェントを Agent2Agent (A2A) プロトコルと 5 種類の MCP の選択肢で束ね、Oracle AI Database@Google Cloud 上の Autonomous AI Database、Exadata、Exascale、Base Database Service や、Compute Engine 上で自己管理している Oracle Database 19c にまたがって問い合わせるアーキテクチャが、再現できる形で公開された。事例では、Moloco が 1 日あたり 1 兆件を超えるプログラマティック広告の入札リクエストと 60 億件のイベントを処理するために、上流のデータパイプラインを Apache Iceberg のレイクハウスとして borderless Lakehouse と Cloud Storage の上に作り替え、BigQuery や Managed Service for Apache Spark といったサーバーレスエンジンでデータを活用してパイプラインを改善したことが紹介された。Dataflow のストリーミングには、スケジュールに基づくオートスケーリングとレイテンシ階層が加わった。従来のリアクティブなオートスケーラーは CPU 使用率・スループット・バックログを見て調整するが、バックログはスパイクが来てからしか溜まらないため本質的に遅れる、という問題に対し、ブラックフライデーのように予測できるピークへ事前に備えられるようにするものだ。ADK については、本番で起きる失敗のモードごとにどのランタイム制御を使うかを対応付けたチートシートが公開された。エージェントがループに陥ったりコンテキストウィンドウを圧迫したりしたときにシステムプロンプトで直したくなるが、それでは防ぎきれず、リトライが思わぬ推論費用や他のユーザーへの遅延、本番リリースの停滞につながるため、アプリケーションのコード側で制限を効かせるべきだとしている。セキュリティでは、ワシントン D.C. で開催された Cyber Defense Summit 2026 のセッションがオンデマンドで公開された。2026 年の攻撃者はスキャンを自動化して作戦を加速するエージェントのネットワークを構築しており、6 時間足らずでシステムを侵害する例もあるとして、アラートは孤立したシグナルに過ぎず、複数のクラウドワークロードにまたがる継続的でリアルタイムな検知によって攻撃の筋書き全体を捉える必要があると Google Threat Intelligence の Sandra Joyce が述べている。
 "topics":
   - "公共・研究: Vera C. Rubin 天文台が BigQuery で 500 PB のデータを管理し毎晩 15 TB を 30,000 人の研究者に提供"
   - "公共・研究: Google Public Sector が Genesis Mission に 4,000 万ドルを拠出し HPC と Gemini を研究機関に提供"
   - "医療: USU の SC2i が Gemini と BigQuery で WounDx を構築し術後合併症を 57% 削減"
+  - "開発環境: Google Antigravity で Swarm (/swarm) と Orchestrator が Google Cloud の顧客向けに提供開始 (Gemini 4 Neon とあわせ、クォータやセキュリティレビューの制約なしに新しいマルチエージェントのワークフローを試行)"
+  - "分析: AI の洞察から業務システムの変更までを 1 つのセマンティックモデルでつなぐ考え方 (今は判断・実行・効果確認を人が複数ツールで行う必要がある)"
+  - "データベース: ADK の Gemini オーケストレーターが 4 つのサブエージェントを A2A と 5 種類の MCP で束ね、Oracle AI Database@Google Cloud (Autonomous AI Database・Exadata・Exascale・Base Database Service) と Compute Engine 上の自己管理 Oracle 19c をまたいで問い合わせる構成"
+  - "事例: Moloco が 1 日 1 兆件超の入札リクエストと 60 億イベントを、Iceberg の borderless Lakehouse と BigQuery・Managed Service for Apache Spark で処理"
+  - "Dataflow: ストリーミングにスケジュールベースのオートスケーリングとレイテンシ階層を追加 (リアクティブなスケーリングの遅れと過剰プロビジョニングの解消)"
+  - "エージェント運用: 本番の失敗モードごとに選ぶ ADK ランタイム制御のチートシート (プロンプトのガードレールだけではループやコンテキスト圧迫、リトライによる費用増や遅延を防げない)"
+  - "セキュリティ: Cyber Defense Summit 2026 のセッションがオンデマンド公開 (攻撃者のエージェントネットワークが 6 時間足らずで侵害する例、アラート単体ではなく攻撃の筋書き全体を継続的・リアルタイムに検知する必要)"
