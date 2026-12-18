@@ -1,0 +1,14 @@
+"date": "2026-12-19"
+"generated_at": "2026-12-19 06:02:17 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 8
+"sources":
+  - "google_cloud_ai_ml_blog"
+  - "google_cloud_blog"
+"overview": |
+  この日は 2 ソースから 8 本 (Google Cloud ブログ 5 本、AI & Machine Learning ブログ 3 本) だが、3 本は両方のブログに重複して掲載されたため実質 5 本。AI モデルでは、Google Cloud と Ai2 (Allen Institute for AI) が次の完全オープンな Olmo を Cloud TPU 上でゼロから共同設計・学習した。アーキテクチャの共同設計、カスタムカーネル、Cloud Pathways による 14 兆トークンの事前学習、長コンテキストとマルチモーダルの中間学習、オープンソースの MaxText での教師ありファインチューニング (SFT) を行い、強化学習もオープンソースの TPU スタックで進めている。米国発の 72.6B パラメーター (アクティブ 4.1B) のハイブリッド Mixture-of-Experts (MoE) モデルで、密な Olmo 3 32B より事前学習の計算量を約 70% 減らしながら、中間学習前の OlmoBaseEval (数学・コード・STEM など 35 タスクの平均) で 7.7 ポイント高い 69.1 (Olmo 3 32B は 61.4) を記録した。重み・学習データ・コード・レシピを公開する方針で、2027 年初めの完全オープンリリースに先立ち、非商用の研究プレビューの申し込みを受け付けている (NeurIPS 2026 で共同発表)。データ分析では、ChatGPT Work の Data agent 向けの Looker プラグインが登場し、質問を Looker が管理する MCP サーバー経由で LookML のセマンティックレイヤーに通すことで、生のテーブルに SQL を推測で書くのではなく、一貫した指標定義と既存の行レベルのアクセス制御のもとで回答やインタラクティブなグラフ・ダッシュボードを作れる。ほかに、Nano Banana 3 や Veo 3.1 などの生成メディア、エージェント (ADK・MCP・A2A)、推論・ファインチューニング・TPU・GKE、開発者ワークフロー、データと RAG、セキュリティ・ネットワーク・FinOps の 6 分野に分けた 88 本以上の生成 AI ハウツーガイド集、2026 年の Google Cloud を月ごとに振り返る記事 (1 月のバンコクリージョン開設などから始まる)、公共機関が大規模なソフトウェアバンドルに縛られず、Google Workspace を既存のバックオフィスシステムと併用して相互運用性と事業継続性を確保する考え方 (米国運輸省が全庁のコラボレーション基盤に Google Workspace を選定した例) が掲載された。
+"topics":
+  - "AI モデル: Ai2 と Cloud TPU で次期 Olmo を共同設計・学習 (72.6B / アクティブ 4.1B の MoE、事前学習の計算量を約 70% 削減し OlmoBaseEval 69.1、2027 年初めに完全オープンリリース予定、研究プレビュー受付中)"
+  - "データ分析: ChatGPT Work の Data agent 向け Looker プラグイン (Looker 管理の MCP サーバーと LookML で統制された指標と行レベルのアクセス制御)"
+  - "学習リソース: 6 分野 88 本以上の生成 AI ハウツーガイド集、2026 年の Google Cloud の振り返り"
+  - "公共機関: Google Workspace と既存システムの併用による相互運用性と事業継続性 (米国運輸省の採用例)"
