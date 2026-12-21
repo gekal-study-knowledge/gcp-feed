@@ -1,0 +1,9 @@
+"entries":
+  "d91b26394da25af29aca6520ae572aa6":
+    "id": "d91b26394da25af29aca6520ae572aa6"
+    "title": "December 19, 2026"
+    "link": "https://docs.cloud.google.com/release-notes#December_19_2026"
+    "published": "2026-12-19 17:00:00"
+    "fetched": "2026-12-22 06:27:20"
+    "summary": "<h2 class=\"release-note-product-title\">Dataproc Metastore</h2>\n<h3>Security</h3>\n<p>Google Cloud addressed\n<a href=\"https://www.cve.org/CVERecord?id=CVE-2026-85269\">CVE-2026-85269</a>, an\nunauthenticated remote code execution vulnerability in Dataproc Metastore\nversions <code>2.3.6</code> and <code>3.1.2</code>. Unsafe Kryo deserialization in the\n<code>get_partitions_by_expr</code> Thrift RPC caused the vulnerability.</p>\n<p>Google Cloud patched this vulnerability on November 26, 2026, for the managed\nDataproc Metastore service. You don't need to take any action for managed\ninstances. Google Cloud has deprecated and removed the public\n<code>gcr.io/cloud-metastore-public/hive-metastore/*</code> container images. Don't use\nthese images.</p>"
+"last_updated": "2026-12-22 06:27:20 JST"
