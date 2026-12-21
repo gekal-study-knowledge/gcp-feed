@@ -1,13 +1,17 @@
 "date": "2026-12-21"
-"generated_at": "2026-12-21 22:01:02 JST"
+"generated_at": "2026-12-22 08:03:28 JST"
 "generated_by": "AI (Claude Opus 5)"
-"article_count": 4
+"article_count": 5
 "sources":
+  - "gcp_release_notes"
   - "google_cloud_japan_blog"
 "overview": |
-  この日は Google Cloud 公式ブログ (日本語) から 4 本の抄訳で、画像モデル Nano Banana 3 の解説が 2 本を占めました。デベロッパー ガイドでは、Gemini for Business の API と Interactions API から使える Nano Banana 3 (gemini-nano-banana-3) の 1K / 2K ネイティブ生成と 2K / 4K / 8K へのアップスケール、背景透過、バイナリマスクによる部分編集、レイヤ分解、編集可能なレイヤ付き SVG を紹介し、既存の generateContent 連携も引き続き動くとしています。プロンプト ガイドでは効果的なプロンプトの公式や 16 進カラー指定・フォント再現などの使い方をまとめています。ほかに、1,300 件超のエージェント実行から得たマルチエージェント コーディングのガードレール設計の知見と、GKE Standard / Autopilot で Namespace ごとに専用の外向き IP を割り当てられる GKE Granular NAT のプレビュー提供開始がありました。
+  この日は 2 ソースから 5 本 (Google Cloud 公式ブログ (日本語) 4 本、リリースノート 1 本) で、日本語ブログの抄訳 4 本のうち画像モデル Nano Banana 3 の解説が 2 本を占めました。デベロッパー ガイドでは、Gemini for Business の API と Interactions API から使える Nano Banana 3 (gemini-nano-banana-3) の 1K / 2K ネイティブ生成と 2K / 4K / 8K へのアップスケール、背景透過、バイナリマスクによる部分編集、レイヤ分解、編集可能なレイヤ付き SVG を紹介し、既存の generateContent 連携も引き続き動くとしています。プロンプト ガイドでは効果的なプロンプトの公式や 16 進カラー指定・フォント再現などの使い方をまとめています。ほかに、1,300 件超のエージェント実行から得たマルチエージェント コーディングのガードレール設計の知見と、GKE Standard / Autopilot で Namespace ごとに専用の外向き IP を割り当てられる GKE Granular NAT のプレビュー提供開始がありました。リリースノートでは、AlloyDB for PostgreSQL の最適化された AI 関数が一般提供になりました。オンライン (ブロッキング) 学習が既定で有効になり、初回のクエリは代理モデルの学習が終わるまで既定 60 秒まで待ってからローカルで実行されます。サンプリング戦略も auto・random・stratified・uncertainty から選べます。Backup and DR ではバックアップ プランのルールごとにカスタムのバックアップ ラベルを設定でき、スケジュールやポリシー単位でバックアップを整理・追跡・絞り込みできるようになりました。Knowledge Catalog では Palantir Foundry Ontology コネクタでオブジェクト型・プロパティ・リンク型・アクション型などの Ontology メタデータを定期的に取り込めるようになり、エントリやアスペクトの変更を時系列で追って前後の差分を確認し意図しない更新を元に戻せるメタデータ変更履歴がプレビュー提供されています。Vertex AI Search では Agent Search の EXISTS フィルタが一般提供となり、指定したフィールドに既定値以外の値があるドキュメントだけを返せます。
 "topics":
   - "生成 AI: Nano Banana 3 デベロッパー ガイド — Gemini for Business API / Interactions API で利用可能、1K・2K 生成と 2K・4K・8K アップスケール (Cloud Storage へ直接出力)、背景透過、バイナリマスク編集、レイヤ分解、レイヤ付き SVG、generateContent も継続利用可"
   - "生成 AI: Nano Banana 3 のプロンプト究極ガイド — 注釈やマスクによる精密編集、透過切り抜き、16 進カラー・フォント指定、長時間の編集セッションでの一貫性、ウェブ検索・動画・PDF へのグラウンディング"
   - "AI エージェント: 1,300 件超の採点付き実行と 90 回のセキュリティ シミュレーションから、自作テストやレビュー エージェント追加・スウォームでは欠陥を防げないことを示し、4 つのエンジニアリング制御を提案"
   - "ネットワーク: GKE Granular NAT をプレビュー提供 (GKE Standard / Autopilot) — Cloud NAT の送信元ベース NAT ルールを基盤に、カスタム リソースで Namespace ごとに静的外部 IP (Public NAT) またはプライベート NAT サブネットを割り当て、プロキシ フリートが不要に"
+  - "データベース (追加分): AlloyDB for PostgreSQL の最適化された AI 関数が一般提供 — オンライン学習が既定で有効 (既定 60 秒まで待機)、サンプリング戦略を auto / random / stratified / uncertainty から選択"
+  - "メタデータ管理 (追加分): Knowledge Catalog に Palantir Foundry Ontology コネクタを追加、メタデータ変更履歴をプレビュー提供 (前後差分の確認と取り消し)"
+  - "検索・バックアップ (追加分): Vertex AI Search の Agent Search で EXISTS フィルタが一般提供、Backup and DR でバックアップ ルールごとのカスタム ラベル設定が可能に"
