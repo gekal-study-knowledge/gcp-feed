@@ -1,0 +1,13 @@
+"date": "2026-12-21"
+"generated_at": "2026-12-21 22:01:02 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 4
+"sources":
+  - "google_cloud_japan_blog"
+"overview": |
+  この日は Google Cloud 公式ブログ (日本語) から 4 本の抄訳で、画像モデル Nano Banana 3 の解説が 2 本を占めました。デベロッパー ガイドでは、Gemini for Business の API と Interactions API から使える Nano Banana 3 (gemini-nano-banana-3) の 1K / 2K ネイティブ生成と 2K / 4K / 8K へのアップスケール、背景透過、バイナリマスクによる部分編集、レイヤ分解、編集可能なレイヤ付き SVG を紹介し、既存の generateContent 連携も引き続き動くとしています。プロンプト ガイドでは効果的なプロンプトの公式や 16 進カラー指定・フォント再現などの使い方をまとめています。ほかに、1,300 件超のエージェント実行から得たマルチエージェント コーディングのガードレール設計の知見と、GKE Standard / Autopilot で Namespace ごとに専用の外向き IP を割り当てられる GKE Granular NAT のプレビュー提供開始がありました。
+"topics":
+  - "生成 AI: Nano Banana 3 デベロッパー ガイド — Gemini for Business API / Interactions API で利用可能、1K・2K 生成と 2K・4K・8K アップスケール (Cloud Storage へ直接出力)、背景透過、バイナリマスク編集、レイヤ分解、レイヤ付き SVG、generateContent も継続利用可"
+  - "生成 AI: Nano Banana 3 のプロンプト究極ガイド — 注釈やマスクによる精密編集、透過切り抜き、16 進カラー・フォント指定、長時間の編集セッションでの一貫性、ウェブ検索・動画・PDF へのグラウンディング"
+  - "AI エージェント: 1,300 件超の採点付き実行と 90 回のセキュリティ シミュレーションから、自作テストやレビュー エージェント追加・スウォームでは欠陥を防げないことを示し、4 つのエンジニアリング制御を提案"
+  - "ネットワーク: GKE Granular NAT をプレビュー提供 (GKE Standard / Autopilot) — Cloud NAT の送信元ベース NAT ルールを基盤に、カスタム リソースで Namespace ごとに静的外部 IP (Public NAT) またはプライベート NAT サブネットを割り当て、プロキシ フリートが不要に"
