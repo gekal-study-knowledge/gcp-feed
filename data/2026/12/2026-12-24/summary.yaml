@@ -1,0 +1,12 @@
+"date": "2026-12-24"
+"generated_at": "2026-12-24 22:02:23 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 3
+"sources":
+  - "google_cloud_japan_blog"
+"overview": |
+  この日は 1 ソースから 3 本 (Google Cloud Japan ブログ)。メルカリの事例では、2025 年 7 月に 33 領域の約 100 名で立ち上げた AI Task Force が 3,800 を超える業務プロセスを見直し、2026 年 1 月時点で全従業員の AI ツール利用率が 100% に、エンジニア 1 名あたりの開発量は AI 導入前の約 7.6 倍、AI による業務時間の削減は推計約 49.5 万時間となった (Task Force は常設の AI Management Office に移行し、3〜5 名のエンジニアと PM 1 名の AI Pods を導入)。商品データのエンベディングとインデックス化のバッチ推論に TPU を採用し、画像とテキストの 2 つの本番エンベディングモデルを JAX に移植して独自の TPU サービングゲートウェイを構築、AI エージェントが書いたコードを本番出力と照合する自動検証を組み込んで、従来 6 か月かかる作業を 2 週間で終えた。Gemini platform 上の TPU v5e で L4 GPU 比で 1 件あたりのバッチ処理コストを約 9% 下げ、TPU v6e 1 枚で L4 GPU 3 枚の約 1.6 倍のスループットを得た。Bigtable では、アクセスパターンが Enterprise / Enterprise Plus エディションで一般提供となり (追加料金・オプトイン不要)、Data API のトラフィック (ReadRows、MutateRow、MutateRows、CheckAndMutateRow、ReadModifyWriteRow) をリクエストパラメータと実行統計から読み取り・書き込み・読み書きにわたる 10 種類のクエリタイプ (ポイント読み取り、短いスキャン、リバーススキャン、スパース読み取り、一括読み取りなど) に自動で分類し、コンソールの [アクセス パターン] ページと Cloud Monitoring の指標でテールレイテンシの調査やマルチテナントのワークロード分離、Data Boost への適格性評価、読み取り効率の測定ができる。SQL 向けにはコンソールで実行パスを可視化する SQL クエリプランも使える (米国 12 月 10 日の記事の抄訳)。セキュリティでは、エージェントのスキルに潜むプロンプトインジェクション・認証情報の窃取・不正なシステムアクセスなどを検出する VirusTotal Skills Scan の提供が始まった。Gemini モデルと安全性分類器を基盤に脅威インテリジェンスのスクリーニングとマルチモデルの意味推論を組み合わせるもので、Google Threat Intelligence と Wiz の全顧客が使え、検出結果は Wiz Security Graph にも追加されて、外部公開されたエージェントか、高い権限や機密データへのアクセスを持つかといった露出経路に基づいて是正の優先順位を付けられる (米国 12 月 11 日の記事の抄訳)。
+"topics":
+  - "事例: メルカリが TPU でエンベディングのバッチ推論を実行 (TPU v5e で L4 GPU 比コスト約 9% 減、v6e 1 枚で L4 3 枚の約 1.6 倍のスループット、構築を 6 か月から 2 週間に)、全社 AI 利用率 100%・業務時間削減約 49.5 万時間"
+  - "データベース: Bigtable のアクセスパターンが Enterprise / Enterprise Plus で一般提供 (10 種類のクエリタイプに自動分類、追加料金なし)、SQL クエリプラン"
+  - "セキュリティ: VirusTotal Skills Scan でエージェントのスキルの悪意を検出、Google Threat Intelligence と Wiz Security Graph に統合"
