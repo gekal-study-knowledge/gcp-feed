@@ -1,0 +1,10 @@
+"date": "2026-12-26"
+"generated_at": "2026-12-28 06:00:43 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 1
+"sources":
+  - "gcp_release_notes"
+"overview": |
+  この日は 1 ソースから 1 本 (リリースノート 1 本)。Gemini Enterprise Agent Platform で、Gemini API の generateContent のバックエンド応答と、streamGenerateContent で最初のチャンクより前に発生したバックエンドエラーに x-goog-request-id HTTP レスポンスヘッダーが付くようになり、一般提供となった。このヘッダーは responseId と同じ不透明な識別子を返し、Cloud Customer Care への問い合わせ時のトラブルシューティングに使える。streamGenerateContent では、成功した応答とストリーム途中のエラーにはヘッダーが付かず、エラー前に受信したストリームのチャンクには代わりに responseId が含まれる。詳細はドキュメントの「Identify requests for support」を参照。
+"topics":
+  - "AI: Gemini Enterprise Agent Platform の Gemini API で x-goog-request-id レスポンスヘッダーが一般提供 (generateContent の応答と streamGenerateContent の最初のチャンク前のエラーが対象、responseId と同じ識別子でサポート問い合わせに利用)"
