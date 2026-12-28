@@ -1,0 +1,14 @@
+"date": "2026-12-28"
+"generated_at": "2026-12-29 06:01:36 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 1
+"sources":
+  - "google_cloud_blog"
+"overview": |
+  この日は 1 本で、Google Intelligent Endpoints の 2026 年の顧客チャンピオンとパートナーを表彰する Google Cloud ブログ記事でした。顧客では、Walmart が 100 万台を超える企業所有端末に Android Enterprise を展開して現場従業員を支え、Salesforce は 80,000 人超の従業員に Chrome Enterprise Premium を短期間で展開しました。Snap は Chrome Enterprise Premium で拡張機能の制御ときめ細かな DLP によるゼロトラストのブラウザ境界をダウンタイムなしで構築し、Meta は Chrome Enterprise と Google Workspace への標準化でセキュリティ基盤を統一してエージェント型 AI のワークフローを支えています。英国雇用年金省 (DWP) は全国の Jobcentre の公共キオスクに ChromeOS Flex をリモート展開してハードウェア調達費と電子廃棄物を削減し、FBI は Android Enterprise と Pixel で公共部門の厳格な環境での基準を示しました。Google Beam では、Spotify が最初の外部導入顧客として 4 拠点で試験運用し、Industrious はコワーキングで初の Beam Network を構築して 160 社に 300 回以上のデモを行いました。ほかに Decathlon、Kingston Council、Randstad、Village Hotels も紹介されています。パートナーでは BT、Citrix、Gapps、ITS Ibelem、Lenovo、Palladium Security、Samsung、Servinformación、Verizon、Zebra Technologies、Zoom (Google Beam のローンチパートナー) が表彰されました。
+"topics":
+  - "エンドポイント: Google Intelligent Endpoints の 2026 年顧客チャンピオン表彰 (Walmart は 100 万台超に Android Enterprise、Salesforce は 80,000 人超に Chrome Enterprise Premium)"
+  - "セキュリティ: Snap が Chrome Enterprise Premium の拡張機能制御と DLP でゼロトラストのブラウザ境界を構築、Meta は Chrome Enterprise と Workspace でセキュリティ基盤を統一"
+  - "公共: 英国 DWP が Jobcentre のキオスクに ChromeOS Flex をリモート展開、FBI が Android Enterprise と Pixel を採用"
+  - "Google Beam: Spotify が最初の外部導入顧客、Industrious がコワーキング初の Beam Network を構築"
+  - "パートナー: BT・Citrix・Lenovo・Samsung・Verizon・Zebra・Zoom などを表彰"
