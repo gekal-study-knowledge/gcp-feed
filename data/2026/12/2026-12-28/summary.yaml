@@ -1,12 +1,17 @@
 "date": "2026-12-28"
-"generated_at": "2026-12-29 06:01:36 JST"
+"generated_at": "2026-12-29 22:00:58 JST"
 "generated_by": "AI (Claude Opus 5)"
-"article_count": 1
+"article_count": 2
 "sources":
+  - "gcp_release_notes"
   - "google_cloud_blog"
 "overview": |
-  この日は 1 本で、Google Intelligent Endpoints の 2026 年の顧客チャンピオンとパートナーを表彰する Google Cloud ブログ記事でした。顧客では、Walmart が 100 万台を超える企業所有端末に Android Enterprise を展開して現場従業員を支え、Salesforce は 80,000 人超の従業員に Chrome Enterprise Premium を短期間で展開しました。Snap は Chrome Enterprise Premium で拡張機能の制御ときめ細かな DLP によるゼロトラストのブラウザ境界をダウンタイムなしで構築し、Meta は Chrome Enterprise と Google Workspace への標準化でセキュリティ基盤を統一してエージェント型 AI のワークフローを支えています。英国雇用年金省 (DWP) は全国の Jobcentre の公共キオスクに ChromeOS Flex をリモート展開してハードウェア調達費と電子廃棄物を削減し、FBI は Android Enterprise と Pixel で公共部門の厳格な環境での基準を示しました。Google Beam では、Spotify が最初の外部導入顧客として 4 拠点で試験運用し、Industrious はコワーキングで初の Beam Network を構築して 160 社に 300 回以上のデモを行いました。ほかに Decathlon、Kingston Council、Randstad、Village Hotels も紹介されています。パートナーでは BT、Citrix、Gapps、ITS Ibelem、Lenovo、Palladium Security、Samsung、Servinformación、Verizon、Zebra Technologies、Zoom (Google Beam のローンチパートナー) が表彰されました。
+  この日は 2 本で、Apigee hybrid のパッチリリースと Google Intelligent Endpoints の表彰記事でした。リリースノートでは Apigee hybrid v1.16.18 が公開され、ランタイムは v1.16.14 と同じく ApigeeValkey をキーバリューストアとして使い (ao.args.valkeyBackend の既定値は true)、ロールバックに必要なため apigee-redis チャートは削除せず引き続きアップグレードするよう案内されています。v1.16.13 (または v1.15.10 以降の 1.15) から直接上げる場合は v1.16.14 の Valkey 切り替え手順に従う必要があり、v1.16.14 より前からの移行ではレート制限カウンターがゼロにリセットされ、Pod 再起動中は一時的に上限を超えるリクエストを許すことがあるため低トラフィック時の実施が推奨されています。修正としては、Message Processor のデバッグマスキングを改め、マスクされていないリクエスト URI やペイロード断片を含むパーサー例外がログに残らないようにしたこと (598010771)、ストリーミング有効時の XSLTransform ポリシーも Java セキュリティサンドボックス内で動くようにしたこと (597071115)、XML パーサーの文字列キャッシュにおけるハッシュ衝突による DoS 脆弱性の修正 (592889329) があり、apigee-asm-ingress と apigee-asm-istiod で CVE-2026-100290、CVE-2026-115819、CVE-2026-121757、CVE-2026-121758、CVE-2026-124024、CVE-2026-126765、CVE-2026-136270、CVE-2026-84243 (istiod は GHSA-5fmr-m6jq-h632、GHSA-9437-hqf7-89h4 も)、apigee-hybrid-cassandra と apigee-hybrid-cassandra-client で CVE-2026-97044、CVE-2026-97047、CVE-2026-97048、CVE-2026-97049、CVE-2026-97050、CVE-2026-97053 に対処しています。ブログでは Google Intelligent Endpoints の 2026 年の顧客チャンピオンとパートナーが表彰されました。顧客では、Walmart が 100 万台を超える企業所有端末に Android Enterprise を展開して現場従業員を支え、Salesforce は 80,000 人超の従業員に Chrome Enterprise Premium を短期間で展開しました。Snap は Chrome Enterprise Premium で拡張機能の制御ときめ細かな DLP によるゼロトラストのブラウザ境界をダウンタイムなしで構築し、Meta は Chrome Enterprise と Google Workspace への標準化でセキュリティ基盤を統一してエージェント型 AI のワークフローを支えています。英国雇用年金省 (DWP) は全国の Jobcentre の公共キオスクに ChromeOS Flex をリモート展開してハードウェア調達費と電子廃棄物を削減し、FBI は Android Enterprise と Pixel で公共部門の厳格な環境での基準を示しました。Google Beam では、Spotify が最初の外部導入顧客として 4 拠点で試験運用し、Industrious はコワーキングで初の Beam Network を構築して 160 社に 300 回以上のデモを行いました。ほかに Decathlon、Kingston Council、Randstad、Village Hotels も紹介されています。パートナーでは BT、Citrix、Gapps、ITS Ibelem、Lenovo、Palladium Security、Samsung、Servinformación、Verizon、Zebra Technologies、Zoom (Google Beam のローンチパートナー) が表彰されました。
 "topics":
+  - "Apigee hybrid: v1.16.18 パッチリリース。ランタイムは引き続き ApigeeValkey を使用し、ロールバック用に apigee-redis チャートは残して更新を継続"
+  - "Apigee hybrid: v1.16.14 より前からの移行ではレート制限カウンターがゼロにリセットされるため低トラフィック時の実施を推奨"
+  - "Apigee hybrid セキュリティ: デバッグマスキングの改善、ストリーミング時の XSLTransform のサンドボックス化、XML パーサーのハッシュ衝突 DoS を修正"
+  - "Apigee hybrid CVE: apigee-asm-ingress / istiod で CVE-2026-100290・115819・121757・121758・124024・126765・136270・84243、cassandra 系で CVE-2026-97044・97047・97048・97049・97050・97053 に対処"
   - "エンドポイント: Google Intelligent Endpoints の 2026 年顧客チャンピオン表彰 (Walmart は 100 万台超に Android Enterprise、Salesforce は 80,000 人超に Chrome Enterprise Premium)"
   - "セキュリティ: Snap が Chrome Enterprise Premium の拡張機能制御と DLP でゼロトラストのブラウザ境界を構築、Meta は Chrome Enterprise と Workspace でセキュリティ基盤を統一"
   - "公共: 英国 DWP が Jobcentre のキオスクに ChromeOS Flex をリモート展開、FBI が Android Enterprise と Pixel を採用"
