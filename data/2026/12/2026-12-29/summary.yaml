@@ -1,0 +1,11 @@
+"date": "2026-12-29"
+"generated_at": "2026-12-31 08:03:00 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 1
+"sources":
+  - "gcp_release_notes"
+"overview": |
+  この日はリリースノートの 1 本のみでした。Firestore in Datastore mode と Firestore with MongoDB compatibility の双方で、データベースへのリクエストにカスタムのタグを付けられるリクエストタグがプレビュー提供となり、使用状況インサイトのダッシュボードでタグ別にリクエストを分析できるようになりました。SAP on Google Cloud では BigQuery Connector for SAP バージョン 2.16 が一般提供となり、BigQuery・Pub/Sub・Cloud Storage 向けの Type G HTTP RFC 宛先で SSL 検証が必須になったほか、API リクエストのパスとクエリパラメータでスペースや特殊文字が自動エンコードされるようになりました。更新前にトランザクション SM59 で SSL が有効かつ証明書が選択されているかを確認し、コネクタのクライアントクラスを直接呼び出すカスタム ABAP コードから手動の CL_HTTP_UTILITY=>ESCAPE_URL 呼び出しを削除しておく必要があります。
+"topics":
+  - "データベース: Firestore in Datastore mode と Firestore with MongoDB compatibility でリクエストタグがプレビュー提供 (使用状況インサイトでタグ別に分析)"
+  - "SAP: BigQuery Connector for SAP 2.16 が一般提供 — Type G HTTP RFC 宛先の SSL 検証が必須化、パス / クエリパラメータの自動エンコード (更新前に SM59 の確認と手動 ESCAPE_URL 呼び出しの削除が必要)"
