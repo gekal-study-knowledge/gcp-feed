@@ -1,0 +1,11 @@
+"date": "2026-12-30"
+"generated_at": "2026-12-31 22:01:13 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 1
+"sources":
+  - "gcp_release_notes"
+"overview": |
+  この日は 1 ソースから 1 本で、リリースノートに Google SecOps と Knowledge Catalog の 2 製品が載りました。Google SecOps では SecOps Labs が提供終了となり、2027 年 1 月 11 日以降は利用できなくなることが告知されました。Knowledge Catalog では Google 提供のセルフホスト型オープンソースコネクタが新たに 9 種追加され、kc-connector Python CLI で配布されるコネクタにより Amazon DynamoDB、Amazon Redshift、Azure Data Factory、Elasticsearch、Fivetran、Informatica Cloud (IDMC)、Neo4j、Teradata、Vertica からメタデータを抽出・インポートできるようになりました。
+"topics":
+  - "廃止: Google SecOps の SecOps Labs が提供終了、2027 年 1 月 11 日以降は利用不可"
+  - "データ管理: Knowledge Catalog にセルフホスト型オープンソースコネクタ 9 種を追加 (kc-connector Python CLI で配布、DynamoDB・Redshift・Azure Data Factory・Elasticsearch・Fivetran・Informatica Cloud (IDMC)・Neo4j・Teradata・Vertica)"
