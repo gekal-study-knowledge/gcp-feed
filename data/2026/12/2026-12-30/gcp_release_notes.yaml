@@ -1,0 +1,9 @@
+"entries":
+  "a329ec8f462b3ff633555a19d123e8b4":
+    "id": "a329ec8f462b3ff633555a19d123e8b4"
+    "title": "December 30, 2026"
+    "link": "https://docs.cloud.google.com/release-notes#December_30_2026"
+    "published": "2026-12-30 17:00:00"
+    "fetched": "2026-12-31 11:09:53"
+    "summary": "<h2 class=\"release-note-product-title\">Google SecOps</h2>\n<h3>Deprecated</h3>\n<p><strong>SecOps Labs reaching end of life</strong></p>\n<p>SecOps Labs is reaching <a href=\"https://docs.cloud.google.com/chronicle/docs/deprecations\">end of life</a> and will no longer be available after January 11, 2027.</p>\n<h2 class=\"release-note-product-title\">Knowledge Catalog</h2>\n<h3>Feature</h3>\n<p>Nine additional Google-contributed, self-hosted open source connectors are available in Knowledge\nCatalog. These open source connectors are distributed through the <code>kc-connector</code> Python CLI. You can extract and import metadata from Amazon DynamoDB, Amazon\nRedshift, Azure Data Factory, Elasticsearch, Fivetran, Informatica Cloud (IDMC),\nNeo4j, Teradata, and Vertica.</p>\n<p>For more information, see\n<a href=\"https://docs.cloud.google.com/knowledge-catalog/docs/managed-connectivity-overview\">Open source connectors</a>.</p>"
+"last_updated": "2026-12-31 11:09:53 JST"
