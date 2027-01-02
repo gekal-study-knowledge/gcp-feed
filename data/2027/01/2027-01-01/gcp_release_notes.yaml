@@ -1,0 +1,9 @@
+"entries":
+  "388bc40109db7f69b12282b59c01b3e2":
+    "id": "388bc40109db7f69b12282b59c01b3e2"
+    "title": "January 01, 2027"
+    "link": "https://docs.cloud.google.com/release-notes#January_01_2027"
+    "published": "2027-01-01 17:00:00"
+    "fetched": "2027-01-02 11:31:25"
+    "summary": "<h2 class=\"release-note-product-title\">Cloud SQL for MySQL</h2>\n<h3>Announcement</h3>\n<p>All Cloud SQL for MySQL 8.0 instances are now enrolled in Cloud SQL extended\nsupport.</p>\n<p><strong>Important:</strong> Extended support is a paid service and is in addition to the\ncurrent cost of your instance. Starting on January 1, 2027, all Cloud SQL for\nMySQL 8.0 instances enrolled in extended support are charged. To opt out of\nextended support charges,\n<a href=\"https://docs.cloud.google.com/sql/docs/mysql/upgrade-major-db-version-inplace\">upgrade your instance</a> to a\nmajor version in regular support. For more information about extended support\nbenefits and pricing, see\n<a href=\"https://docs.cloud.google.com/sql/docs/mysql/extended-support\">Extended support for Cloud SQL</a>.</p>"
+"last_updated": "2027-01-02 11:31:25 JST"
