@@ -1,0 +1,10 @@
+"date": "2027-01-01"
+"generated_at": "2027-01-02 22:00:45 JST"
+"generated_by": "AI (Claude Opus 5)"
+"article_count": 1
+"sources":
+  - "gcp_release_notes"
+"overview": |
+  この日はリリースノート 1 本で、Cloud SQL for MySQL の告知のみでした。すべての Cloud SQL for MySQL 8.0 インスタンスが Cloud SQL 延長サポートに登録され、2027 年 1 月 1 日から延長サポートに登録された MySQL 8.0 インスタンスへの課金が始まります。延長サポートは有料サービスで、インスタンスの現行料金に上乗せされます。課金を避けるには、通常サポート中のメジャーバージョンへインスタンスをアップグレードする必要があります。特典と料金の詳細は「Extended support for Cloud SQL」のドキュメントに案内されています。
+"topics":
+  - "Cloud SQL for MySQL: 全 MySQL 8.0 インスタンスが延長サポートに登録され、2027 年 1 月 1 日から延長サポート料金 (現行料金に上乗せ) の課金開始 — 回避するには通常サポート中のメジャーバージョンへアップグレード"
